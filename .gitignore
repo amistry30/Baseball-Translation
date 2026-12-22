@@ -1,0 +1,16 @@
+# Secrets: never commit these
+.env
+.streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store

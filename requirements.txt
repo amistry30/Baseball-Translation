@@ -1,0 +1,6 @@
+# Packages the app needs to run.
+# "~=" accepts compatible updates (1.69.x) but not the next minor version.
+streamlit~=1.69.0
+pandas~=3.1.2
+
+# Added in Stage 6 (AI translation): openai, python-dotenv
