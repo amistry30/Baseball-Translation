@@ -1,3 +1,5 @@
+<img src="assets/logo.png" alt="Dugout Bridge logo" width="96">
+
 # Dugout Bridge
 
 A bilingual English and Spanish communication app for baseball staff and
@@ -6,8 +8,9 @@ Spanish-speaking players.
 > Dugout Bridge supports basic communication and does not replace qualified
 > interpreters or medical professionals.
 
-**Status:** Stage 1 of 8, project setup. The phrase library, Staff Mode, Player
-Mode, and AI translation are not built yet.
+**Status:** Stage 2 of 8, design and interface. Home, Staff Mode, and Player Mode
+screens are in place with example content. The phrase library, search, full player
+responses, and AI translation are not built yet.
 
 ## Run it locally
 
@@ -52,11 +55,13 @@ python -m pytest
 | Path | Purpose |
 | --- | --- |
 | `app.py` | Entry point that Streamlit runs |
-| `modules/` | Application logic, such as phrase loading and search |
+| `modules/` | One file per screen, plus application logic from Stage 3 |
 | `components/` | Reusable interface pieces, such as styling and buttons |
 | `data/` | The phrase library, stored as CSV |
 | `tests/` | Automated tests |
-| `assets/` | Logo and images |
+| `assets/` | Logo and `styles.css` |
+| `static/` | The Archivo font (SIL Open Font License) |
+| `.streamlit/config.toml` | Theme colors, font, and server settings |
 | `requirements.txt` | Packages needed to run the app |
 | `requirements-dev.txt` | The same packages plus testing tools |
 | `.env.example` | Template for the optional OpenAI key |

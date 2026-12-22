@@ -1,1 +1,1 @@
-"""Reusable interface pieces: styling, phrase cards, buttons. Added from Stage 2 onward."""
+"""Reusable interface pieces: styling, header, phrase card, answer buttons."""
