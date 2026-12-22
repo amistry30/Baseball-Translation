@@ -37,9 +37,10 @@ def load_styles() -> None:
     st.html(ASSETS / "styles.css")
 
 
-def show_page_intro(title: str, text: str) -> None:
+def show_page_intro(title: str, text: str = "") -> None:
     st.html(f'<h1 class="page-title">{title}</h1>')
-    st.html(f'<p class="page-text">{text}</p>')
+    if text:
+        st.html(f'<p class="page-text">{text}</p>')
 
 
 def show_safety_notice(language: str = "en") -> None:

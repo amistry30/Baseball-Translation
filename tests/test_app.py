@@ -45,14 +45,64 @@ def test_home_offers_both_modes_and_shows_safety_notice():
     assert "does not replace qualified interpreters" in html
 
 
-def test_staff_example_is_labelled_pending():
+def open_staff_mode() -> AppTest:
     app = AppTest.from_function(staff_page).run()
-
     assert not app.exception
+    return app
+
+
+def result_buttons(app: AppTest) -> list:
+    return [b for b in app.button if (b.key or "").startswith("result-")]
+
+
+def result_labels(app: AppTest) -> str:
+    return " ".join(button.label for button in result_buttons(app))
+
+
+def test_staff_can_browse_a_category_and_open_a_phrase():
+    app = open_staff_mode()
+    app.button(key="tile-Pitching").click().run()
+    assert "Throw strikes." in result_labels(app)
+
+    first = result_buttons(app)[0]
+    first.click().run()
+    assert "phrase-card" in page_html(app)
+
+
+def test_staff_search_opens_medical_phrase_with_warnings():
+    app = open_staff_mode()
+    app.text_input(key="query").set_value("elbow").run()
+    first = result_buttons(app)[0]
+    assert "elbow" in first.label
+
+    first.click().run()
     html = page_html(app)
-    assert "¿Estás listo?" in html
+    assert "¿Te duele el codo?" in html
     assert "Pending Review" in html
-    assert "Human Verified" not in html
+    assert "not a diagnosis" in html
+
+    next(b for b in app.button if b.label == "Back to phrases").click().run()
+    assert app.text_input(key="query").value == "elbow"
+
+
+def test_changing_category_clears_the_situation():
+    app = open_staff_mode()
+    app.button(key="tile-Pitching").click().run()
+    app.pills(key="situation").set_value("Bullpen").run()
+    assert "Throw strikes." not in result_labels(app)
+
+    app.selectbox(key="category").set_value("Defense").run()
+    assert not app.exception
+    assert "Stay low." in result_labels(app)
+
+
+def test_start_over_returns_to_the_categories():
+    app = open_staff_mode()
+    app.text_input(key="query").set_value("zzzz").run()
+    assert result_labels(app) == ""
+
+    next(b for b in app.button if b.label == "Start over").click().run()
+    assert app.button(key="tile-Pitching")
 
 
 def test_player_answer_is_confirmed_and_can_be_changed():

@@ -120,13 +120,14 @@
 }
 .phrase-spanish {
   margin: 0;
-  font-size: clamp(3rem, 12vw, 6.5rem);
+  font-size: clamp(2.625rem, 12vw, 6.5rem);
   font-weight: 750;
   line-height: 1.02;
   letter-spacing: -0.02em;
   overflow-wrap: break-word;
   text-wrap: balance;
 }
+.phrase-long { font-size: clamp(2.125rem, 8vw, 4.5rem); line-height: 1.08; }
 .phrase-english { margin: 1.5rem 0 0; font-size: 1.375rem; font-weight: 600; }
 .phrase-say { margin: 0.25rem 0 1.5rem; font-size: 1.125rem; color: var(--slate-dark); }
 
@@ -145,6 +146,60 @@
 .badge-verified { --dot: var(--green); background: #e2f4ec; }
 .badge-ai { --dot: var(--amber); background: #fcf0dc; }
 .badge-pending { --dot: var(--slate); background: #e8ecf2; }
+
+.phrase-status { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; font-size: 0.9375rem; color: var(--slate-dark); }
+.medical-note {
+  margin: 1.25rem 0 0;
+  padding: 0.875rem 1rem;
+  border-radius: 0.75rem;
+  background: #fcf0dc;
+  border: 1.5px solid var(--amber);
+  line-height: 1.45;
+}
+.slang { margin-top: 1.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); line-height: 1.45; }
+.slang p { margin: 0.25rem 0 0; }
+.slang .slang-term { margin: 0; font-size: 1.5rem; font-weight: 700; }
+.slang .slang-place { font-weight: 600; }
+.slang-caution .slang-place { display: inline-block; padding: 0.25rem 0.625rem; border-radius: 0.5rem; background: #fcf0dc; }
+
+/* Staff search */
+.st-key-query input:focus-visible { outline: none !important; } /* its frame turns blue instead */
+.st-key-query input { min-height: 3.25rem; font-size: 1.125rem; }
+.st-key-filters [data-baseweb="select"] > div { min-height: 3rem; }
+.st-key-situation button { min-height: 2.75rem; }
+.st-key-situation button[aria-checked="true"], .st-key-situation button[kind$="Active"] { color: var(--blue-dark); }
+.st-key-situation button[aria-checked="true"] p, .st-key-situation button[kind$="Active"] p { color: var(--blue-dark); font-weight: 600; }
+.st-key-category-tiles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(10rem, 1fr));
+  gap: 0.75rem;
+}
+.st-key-category-tiles button, .st-key-results button {
+  justify-content: flex-start;
+  text-align: left;
+  background: var(--white);
+  border: 1px solid var(--line);
+}
+.st-key-category-tiles button *, .st-key-results button * { justify-content: flex-start; }
+.st-key-category-tiles button > *, .st-key-results button > *, .st-key-category-tiles button [data-testid="stMarkdownContainer"], .st-key-results button [data-testid="stMarkdownContainer"] { width: 100%; }
+.st-key-category-tiles button { min-height: 4.5rem; height: 100%; padding: 0.75rem 1rem; }
+.st-key-category-tiles button p { font-size: 1.0625rem; font-weight: 600; line-height: 1.25; text-align: left; white-space: normal; }
+.st-key-results { gap: 0.5rem; }
+.st-key-results button { min-height: 4.25rem; padding: 0.625rem 1rem; }
+.st-key-results button p { font-size: 1.0625rem; line-height: 1.4; text-align: left; white-space: normal; }
+.st-key-category-tiles button:hover, .st-key-results button:hover { border-color: var(--blue); color: var(--navy); }
+.st-key-results-bar { justify-content: space-between; }
+.st-key-results-bar button { min-height: 2.75rem; color: var(--blue-dark); }
+.st-key-card-actions { margin-top: 1.25rem; }
+.st-key-card-actions button, .st-key-card-actions [data-testid="stPageLink"] a {
+  min-height: 3rem;
+  padding: 0 1.125rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+}
+.st-key-card-actions [data-testid="stPageLink"] a { background: var(--blue-dark); border-color: var(--blue-dark); }
+.st-key-card-actions [data-testid="stPageLink"] a * { color: var(--white); font-weight: 600; }
 
 /* Player answers */
 .st-key-answers { gap: 0.75rem; }
