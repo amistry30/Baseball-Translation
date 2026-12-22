@@ -261,7 +261,7 @@
   .seam-logo { left: auto; right: 1rem; top: 50%; width: 5.5rem; height: 5.5rem; transform: translateY(-50%); }
   .brand { gap: 0.5rem; }
   .st-key-ai-options { flex-direction: column; }
-  .st-key-ai-options > * { width: 100%; }
+  .st-key-ai-options > * { flex: none; width: 100%; }
   .brand img { width: 2.125rem; height: 2.125rem; }
   .brand-name { font-size: 0.9375rem; }
   .brand-mode { font-size: 0.875rem; }
