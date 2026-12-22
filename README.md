@@ -8,9 +8,21 @@ Spanish-speaking players.
 > Dugout Bridge supports basic communication and does not replace qualified
 > interpreters or medical professionals.
 
-**Status:** Stage 4 of 8, Staff Mode. Staff can search, filter, and show phrases.
-Every translation is awaiting human review. Full player responses and AI
-translation are not built yet.
+**Status:** Stage 5 of 8, Player Mode. Staff can find and show a phrase, and the
+player can answer by tapping. Every translation is awaiting human review. AI
+translation is not built yet.
+
+## How it works
+
+Staff and player share one phone or tablet.
+
+1. In Staff Mode, find a phrase and show the large Spanish text to the player.
+2. Tap **Open player answers** and hand over the device.
+3. The player taps words, a pain level from 0 to 10, or body parts.
+4. The English meaning appears straight away, and again in Staff Mode.
+
+Answers are kept only while the app is open in that browser tab. They are never
+saved to a file.
 
 ## Run it locally
 

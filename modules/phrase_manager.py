@@ -8,9 +8,10 @@ from pathlib import Path
 import pandas as pd
 
 from modules.validation import (
+    REQUIRED_COLUMNS,
     PhraseFileError,
-    check_columns,
     find_row_problems,
+    read_table,
     split_regions,
 )
 
@@ -23,18 +24,7 @@ def load_phrases(path: Path = PHRASES_PATH) -> tuple[pd.DataFrame, list[str]]:
     A row that breaks a rule is left out and reported, so one mistake doesn't
     stop the app. Raises PhraseFileError if the whole file is unusable.
     """
-    try:
-        # dtype=str keeps every value as text. keep_default_na=False keeps
-        # blank cells as "" instead of pandas' special NaN value.
-        phrases = pd.read_csv(path, dtype=str, keep_default_na=False)
-    except FileNotFoundError as error:
-        raise PhraseFileError(f"Phrase file not found: {path}") from error
-    except (pd.errors.ParserError, pd.errors.EmptyDataError, UnicodeDecodeError) as error:
-        raise PhraseFileError(f"Phrase file could not be read: {error}") from error
-
-    check_columns(phrases)
-    # Rows with too few cells are padded with NaN, even with keep_default_na off.
-    phrases = phrases.fillna("").apply(lambda column: column.str.strip())
+    phrases = read_table(path, REQUIRED_COLUMNS)
 
     problems = []
     usable = []

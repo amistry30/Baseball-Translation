@@ -2,10 +2,12 @@
 
 import streamlit as st
 
+from components.answer_panel import show_staff_answers
 from components.header import show_header
 from components.phrase_card import show_phrase_card
 from components.styling import show_page_intro, show_safety_notice
 from modules.phrase_manager import PHRASES_PATH, load_phrases
+from modules.player_responses import get_answers, load_answer_choices
 from modules.search import (
     SYNONYMS_PATH,
     filter_phrases,
@@ -149,6 +151,9 @@ def _show_open_phrase(phrase, player_page) -> None:
     ):
         st.button("Back to phrases", on_click=_close_phrase)
         st.page_link(player_page, label="Open player answers")
+    answers = get_answers(st.session_state)
+    if answers["question"] == phrase["phrase_id"]:
+        show_staff_answers(answers, load_answer_choices())
     show_phrase_card(phrase)
 
 
@@ -172,6 +177,9 @@ def render(home_page, player_page) -> None:
         show_safety_notice("en")
         return
 
+    answers = get_answers(st.session_state)
+    if answers["question"] is None:
+        show_staff_answers(answers, load_answer_choices())
     show_page_intro("Find a phrase")
     if problems:
         st.warning(
