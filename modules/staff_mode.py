@@ -157,7 +157,7 @@ def _show_open_phrase(phrase, player_page) -> None:
     show_phrase_card(phrase)
 
 
-def render(home_page, player_page) -> None:
+def render(home_page, player_page, translate_page) -> None:
     show_header(
         "staff", "Staff Mode", {"Home": home_page, "Player Mode": player_page}
     )
@@ -191,4 +191,6 @@ def render(home_page, player_page) -> None:
         _show_results(phrases, synonyms)
     else:
         _show_category_tiles()
+    with st.container(key="ai-link"):
+        st.page_link(translate_page, label="Can't find it? Translate with AI")
     show_safety_notice("en")

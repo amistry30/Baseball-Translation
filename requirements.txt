@@ -3,4 +3,7 @@
 streamlit~=1.69.0
 pandas~=3.1.2
 
-# Added in Stage 6 (AI translation): openai, python-dotenv
+# AI translation. The openai package also works with other providers that copy
+# OpenAI's API, including Groq, the free default.
+openai~=3.74.1
+python-dotenv~=1.2.4
