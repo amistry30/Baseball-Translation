@@ -8,8 +8,8 @@ Spanish-speaking players.
 > Dugout Bridge supports basic communication and does not replace qualified
 > interpreters or medical professionals.
 
-**Status:** Stage 3 of 8, phrase database. The phrase library is drafted, and every
-translation is awaiting human review. Search, full player responses, and AI
+**Status:** Stage 4 of 8, Staff Mode. Staff can search, filter, and show phrases.
+Every translation is awaiting human review. Full player responses and AI
 translation are not built yet.
 
 ## Run it locally

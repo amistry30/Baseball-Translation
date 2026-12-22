@@ -33,6 +33,12 @@ marked `pending`.
 records whether a term suits a professional setting. The second means a phrase
 can't be marked verified without naming who checked it.
 
+## Related searches
+
+`synonyms.csv` connects a search word to other phrases. For example, `heater` also
+finds "fastball". List several searches in `also_search`, separated by `; `. A test
+checks that every search word leads to at least one phrase.
+
 ## Pronunciation guide
 
 - Syllables are joined with hyphens, and the stressed one is in capitals.
