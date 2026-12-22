@@ -1,16 +1,12 @@
 """Staff Mode: English screens for coaches, trainers and clubhouse staff."""
 
+import streamlit as st
+
 from components.header import show_header
 from components.phrase_card import show_phrase_card
 from components.styling import show_page_intro, show_safety_notice
-
-# One example so the card can be reviewed. Stage 3 replaces it with the CSV.
-EXAMPLE_PHRASE = {
-    "spanish": "¿Estás listo?",
-    "english": "Are you ready?",
-    "pronunciation": "es-TAS LEES-toh",
-    "status": "pending",
-}
+from modules.phrase_manager import load_phrases
+from modules.validation import PhraseFileError
 
 
 def render(home_page, player_page) -> None:
@@ -19,7 +15,31 @@ def render(home_page, player_page) -> None:
     )
     show_page_intro(
         "Show this to the player",
-        "This is an example phrase. Search and categories arrive in Stage 4.",
+        "This is the first phrase in the library. Search and categories arrive "
+        "in Stage 4.",
     )
-    show_phrase_card(**EXAMPLE_PHRASE)
+
+    try:
+        phrases, problems = load_phrases()
+    except PhraseFileError as error:
+        st.error(f"The phrase library could not be loaded. {error}")
+        return
+
+    if problems:
+        st.warning(
+            f"{len(problems)} problems found in the phrase library. Affected "
+            "phrases are hidden. Run python -m modules.phrase_manager for details."
+        )
+    if phrases.empty:
+        st.error("The phrase library has no usable phrases.")
+        return
+
+    # Stage 4 replaces this with the phrase the user picks.
+    phrase = phrases.iloc[0]
+    show_phrase_card(
+        phrase["spanish"],
+        phrase["english"],
+        phrase["pronunciation"],
+        phrase["verified"],
+    )
     show_safety_notice("en")

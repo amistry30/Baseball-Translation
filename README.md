@@ -8,9 +8,9 @@ Spanish-speaking players.
 > Dugout Bridge supports basic communication and does not replace qualified
 > interpreters or medical professionals.
 
-**Status:** Stage 2 of 8, design and interface. Home, Staff Mode, and Player Mode
-screens are in place with example content. The phrase library, search, full player
-responses, and AI translation are not built yet.
+**Status:** Stage 3 of 8, phrase database. The phrase library is drafted, and every
+translation is awaiting human review. Search, full player responses, and AI
+translation are not built yet.
 
 ## Run it locally
 
@@ -57,7 +57,7 @@ python -m pytest
 | `app.py` | Entry point that Streamlit runs |
 | `modules/` | One file per screen, plus application logic from Stage 3 |
 | `components/` | Reusable interface pieces, such as styling and buttons |
-| `data/` | The phrase library, stored as CSV |
+| `data/` | The phrase library, stored as CSV, and [how to edit it](data/README.md) |
 | `tests/` | Automated tests |
 | `assets/` | Logo and `styles.css` |
 | `static/` | The Archivo font (SIL Open Font License) |
