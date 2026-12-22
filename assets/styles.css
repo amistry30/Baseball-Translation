@@ -202,6 +202,16 @@
 .st-key-card-actions [data-testid="stPageLink"] a, .st-key-panel-actions [data-testid="stPageLink"] a { background: var(--blue-dark); border-color: var(--blue-dark); }
 .st-key-card-actions [data-testid="stPageLink"] a *, .st-key-panel-actions [data-testid="stPageLink"] a * { color: var(--white); font-weight: 600; }
 
+/* AI translation. The amber edge sets it apart from library phrases. */
+.phrase-card-ai { border: 2px solid var(--amber); }
+.phrase-card-ai .phrase-spanish { font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.12; }
+.st-key-ai-anyway button { min-height: 3rem; }
+.st-key-ai-link [data-testid="stPageLink"] a { min-height: 3rem; padding: 0 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--white); }
+.st-key-ai-link a * { color: var(--blue-dark); font-weight: 600; }
+.st-key-ai_text textarea { font-size: 1.125rem; }
+[data-testid="stFormSubmitButton"] button { min-height: 3.25rem; padding: 0 1.5rem; background: var(--blue-dark); border-color: var(--blue-dark); }
+[data-testid="stFormSubmitButton"] button p { font-weight: 600; }
+
 /* Player answers */
 [class*="st-key-answers-"] { display: grid; gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .st-key-answers-situation, .st-key-answers-common { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
@@ -250,6 +260,8 @@
   .st-key-side-player { border-radius: 0 0 1.5rem 1.5rem; }
   .seam-logo { left: auto; right: 1rem; top: 50%; width: 5.5rem; height: 5.5rem; transform: translateY(-50%); }
   .brand { gap: 0.5rem; }
+  .st-key-ai-options { flex-direction: column; }
+  .st-key-ai-options > * { flex: none; width: 100%; }
   .brand img { width: 2.125rem; height: 2.125rem; }
   .brand-name { font-size: 0.9375rem; }
   .brand-mode { font-size: 0.875rem; }

@@ -33,7 +33,7 @@ def staff_page():
 
     page = st.Page(lambda: None, title="Other", url_path="other")
     st.navigation([page], position="hidden")
-    staff_mode.render(page, page)
+    staff_mode.render(page, page, page)
 
 
 def test_home_offers_both_modes_and_shows_safety_notice():

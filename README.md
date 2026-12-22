@@ -8,9 +8,9 @@ Spanish-speaking players.
 > Dugout Bridge supports basic communication and does not replace qualified
 > interpreters or medical professionals.
 
-**Status:** Stage 5 of 8, Player Mode. Staff can find and show a phrase, and the
-player can answer by tapping. Every translation is awaiting human review. AI
-translation is not built yet.
+**Status:** Stage 6 of 8, AI translation. Staff can find and show a phrase, the
+player can answer by tapping, and AI can translate other messages. Every library
+translation is awaiting human review.
 
 ## How it works
 
@@ -56,6 +56,38 @@ streamlit run app.py
 
 The app opens at http://localhost:8501. Press Ctrl+C in the terminal to stop it.
 
+## Turn on AI translation (optional, free)
+
+Everything else works without this.
+
+1. Create a free key at [console.groq.com/keys](https://console.groq.com/keys). No
+   payment card is needed.
+2. Copy `.env.example` to a new file named `.env`.
+3. Put the key after `AI_API_KEY=`, save, and restart the app.
+
+Never commit `.env` or share the key. Git already ignores the file.
+
+**Limits.** In December 2026, Groq's
+[free plan](https://console.groq.com/docs/rate-limits) allowed 10 requests a minute
+and 100 a day for the default model. Everyone using the app shares that allowance,
+and Groq can change it.
+
+**Privacy.** Messages are sent to Groq. Its
+[data page](https://console.groq.com/docs/your-data) says it does not keep them by
+default, but may log them for up to 30 days to investigate errors or abuse. You can
+turn that off in Groq's Data Controls. Its
+[terms](https://console.groq.com/docs/legal/services-agreement) do not allow
+protected health information without a separate agreement, so never enter names or a
+player's private health details.
+
+**Safeguards.** Every AI translation is labelled "AI Generated – Unverified" and
+never enters the phrase library. Messages that look medical are held on the device
+until staff confirm, and library phrases are offered first. The medical check looks
+for common words and can miss some.
+
+**Other providers.** `AI_BASE_URL` and `AI_MODEL` in `.env` switch to another service
+that supports OpenAI's API and structured outputs, including OpenAI itself.
+
 ## Run the tests
 
 ```bash
@@ -76,4 +108,4 @@ python -m pytest
 | `.streamlit/config.toml` | Theme colors, font, and server settings |
 | `requirements.txt` | Packages needed to run the app |
 | `requirements-dev.txt` | The same packages plus testing tools |
-| `.env.example` | Template for the optional OpenAI key |
+| `.env.example` | Template for the optional AI translation settings |

@@ -62,6 +62,35 @@ def _slang_section(phrase) -> str:
     )
 
 
+def show_ai_card(result) -> None:
+    """Show an AI translation, always labelled with its unverified status."""
+    language = "es" if result.direction == "English to Spanish" else "en"
+    parts = [
+        f'<p class="phrase-spanish" lang="{language}">'
+        f"{escape(result.translation)}</p>",
+        f'<p class="phrase-english">{escape(result.original)}</p>',
+    ]
+    if result.pronunciation:
+        parts.append(f'<p class="phrase-say">Say it: {escape(result.pronunciation)}</p>')
+    parts.append(
+        f'<p class="phrase-status">{status_badge(result.status)} '
+        f"{STATUSES[result.status][2]}</p>"
+    )
+    if result.is_medical:
+        parts.append(f'<p class="medical-note">{MEDICAL_NOTE}</p>')
+    if result.alternative or result.notes:
+        parts.append('<div class="slang">')
+        if result.alternative:
+            parts.append("<p>Another way to say it</p>")
+            parts.append(
+                f'<p class="slang-term" lang="{language}">{escape(result.alternative)}</p>'
+            )
+        if result.notes:
+            parts.append(f"<p>{escape(result.notes)}</p>")
+        parts.append("</div>")
+    st.html(f'<div class="phrase-card phrase-card-ai">{"".join(parts)}</div>')
+
+
 def show_phrase_card(phrase) -> None:
     """Show one phrase. It can be a dict or a row of the phrase library."""
     size = " phrase-long" if _needs_smaller_text(phrase["spanish"]) else ""

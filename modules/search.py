@@ -22,6 +22,12 @@ IGNORED_WORDS = set(
     "el la los las un una de del al en y tu te me mi es que se".split()
 )
 
+# Also ignored when comparing whole sentences, where they match too easily.
+SENTENCE_WORDS = set(
+    "when what where how who this that with have can will not cuando que donde como "
+    "quien esto eso con por para no".split()
+)
+
 # A shorter word must match a whole word, so "bus" doesn't find "busca".
 MIN_PARTIAL_LENGTH = 4
 
@@ -108,6 +114,42 @@ def search_phrases(
     order = order[order["score"] > 0]
     order = order.sort_values(["score", "verified"], ascending=False, kind="stable")
     return phrases.loc[order.index]
+
+
+def similar_phrases(
+    phrases: pd.DataFrame,
+    text: str,
+    synonyms: dict[str, list[str]],
+    medical_only: bool = False,
+    limit: int = 3,
+) -> pd.DataFrame:
+    """Return the phrases that share the most words with a whole sentence.
+
+    Unlike a search, a phrase doesn't need to contain every word.
+    """
+    if medical_only:
+        phrases = phrases[phrases["is_medical"]]
+    ignored = IGNORED_WORDS | SENTENCE_WORDS
+    words = [word for word in split_words(text) if word not in ignored]
+    if not words or phrases.empty:
+        return phrases.head(0)
+
+    def shared_words(row: pd.Series) -> int:
+        found = set(split_words(f"{row['english']} {row['spanish']} {row['slang']}"))
+        points = 0
+        for word in set(words):
+            if word in found:
+                points += 2
+            elif any(
+                set(_important(split_words(item))) <= found
+                for item in synonyms.get(word, [])
+            ):
+                points += 1
+        return points
+
+    points = phrases.apply(shared_words, axis=1)
+    best = points[points >= 2].sort_values(ascending=False, kind="stable")
+    return phrases.loc[best.index[:limit]]
 
 
 def suggest_spelling(
