@@ -1,4 +1,6 @@
-"""Rules every row of the phrase library must follow."""
+"""Rules the data files must follow."""
+
+from pathlib import Path
 
 import pandas as pd
 
@@ -9,6 +11,7 @@ REQUIRED_COLUMNS = [
     "pronunciation",
     "category",
     "situation",
+    "answer_with",
     "region",
     "slang",
     "slang_explanation",
@@ -18,7 +21,7 @@ REQUIRED_COLUMNS = [
     "is_medical",
 ]
 
-# These may never be blank. The slang and reviewer columns can be.
+# These may never be blank. The other columns can be.
 NEVER_BLANK = [
     "phrase_id",
     "english",
@@ -27,7 +30,6 @@ NEVER_BLANK = [
     "category",
     "situation",
     "region",
-    "verified",
     "is_medical",
 ]
 
@@ -59,12 +61,15 @@ REGIONS = [
     "Colombia",
 ]
 
+# How a player answers a phrase. Blank means with words, such as "Sí".
+ANSWER_TYPES = ["", "pain", "body"]
+
 STATUS_VALUES = ["verified", "ai", "pending"]
 REGISTERS = ["neutral", "informal", "potentially offensive", "vulgar"]
 
 
 class PhraseFileError(Exception):
-    """The phrase file is missing or can't be used at all."""
+    """A data file is missing or can't be used at all."""
 
 
 def split_regions(region: str) -> list[str]:
@@ -72,10 +77,32 @@ def split_regions(region: str) -> list[str]:
     return [name.strip() for name in region.split(";")]
 
 
-def check_columns(phrases: pd.DataFrame) -> None:
-    missing = [name for name in REQUIRED_COLUMNS if name not in phrases.columns]
+def read_table(path: Path, required_columns: list[str]) -> pd.DataFrame:
+    """Read a CSV as plain text. Raises PhraseFileError if it can't be used."""
+    try:
+        # dtype=str keeps every value as text. keep_default_na=False keeps
+        # blank cells as "" instead of pandas' special NaN value.
+        table = pd.read_csv(path, dtype=str, keep_default_na=False)
+    except FileNotFoundError as error:
+        raise PhraseFileError(f"File not found: {path}") from error
+    except (pd.errors.ParserError, pd.errors.EmptyDataError, UnicodeDecodeError) as error:
+        raise PhraseFileError(f"{path.name} could not be read: {error}") from error
+
+    missing = [name for name in required_columns if name not in table.columns]
     if missing:
-        raise PhraseFileError(f"Missing columns: {', '.join(missing)}")
+        raise PhraseFileError(f"{path.name} is missing columns: {', '.join(missing)}")
+    # Rows with too few cells are padded with NaN, even with keep_default_na off.
+    return table.fillna("").apply(lambda column: column.str.strip())
+
+
+def find_status_problems(row: pd.Series) -> list[str]:
+    """Check the review status, which every translation has."""
+    if row["verified"] not in STATUS_VALUES:
+        return [f'verified has an unknown value: "{row["verified"]}"']
+    # A translation only counts as verified when a named person reviewed it.
+    if row["verified"] == "verified" and not row["reviewed_by"]:
+        return ["marked verified, but reviewed_by is blank"]
+    return []
 
 
 def find_row_problems(row: pd.Series) -> list[str]:
@@ -84,7 +111,6 @@ def find_row_problems(row: pd.Series) -> list[str]:
 
     allowed_values = {
         "category": CATEGORIES,
-        "verified": STATUS_VALUES,
         "is_medical": ["true", "false"],
     }
     for name, allowed in allowed_values.items():
@@ -95,9 +121,10 @@ def find_row_problems(row: pd.Series) -> list[str]:
         if region and region not in REGIONS:
             problems.append(f'region has an unknown value: "{region}"')
 
-    # A phrase only counts as verified when a named person reviewed it.
-    if row["verified"] == "verified" and not row["reviewed_by"]:
-        problems.append("marked verified, but reviewed_by is blank")
+    if row["answer_with"] not in ANSWER_TYPES:
+        problems.append(f'answer_with has an unknown value: "{row["answer_with"]}"')
+
+    problems += find_status_problems(row)
 
     if row["category"] in MEDICAL_CATEGORIES and row["is_medical"] != "true":
         problems.append("medical category, but is_medical is not true")

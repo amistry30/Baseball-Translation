@@ -6,6 +6,7 @@ import pytest
 from streamlit.testing.v1 import AppTest
 
 from components.phrase_card import status_badge
+from modules.phrase_manager import load_phrases
 
 APP_PATH = Path(__file__).parent.parent / "app.py"
 
@@ -105,16 +106,85 @@ def test_start_over_returns_to_the_categories():
     assert app.button(key="tile-Pitching")
 
 
-def test_player_answer_is_confirmed_and_can_be_changed():
+def test_player_answer_shows_english_and_can_be_changed():
     app = AppTest.from_function(player_page).run()
     assert not app.exception
-    assert "Tu respuesta" not in page_html(app)
+    assert "Respuesta registrada" not in page_html(app)
 
-    app.button(key="basic_response-Un poco").click().run()
-    assert "Tu respuesta: Un poco" in page_html(app)
+    app.button(key="basic-R003").click().run()
+    html = page_html(app)
+    assert "Respuesta registrada: Un poco." in html
+    assert "Player says: &quot;A little.&quot;" in html
 
-    app.button(key="basic_response-No").click().run()
-    assert "Tu respuesta: No<" in page_html(app)
+    app.button(key="basic-R002").click().run()
+    html = page_html(app)
+    assert "Player says: &quot;No.&quot;" in html
+    assert "A little" not in html
+
+
+def player_mode_for(phrase_english: str) -> AppTest:
+    """Open Player Mode while staff have a phrase open."""
+    phrases, _ = load_phrases()
+    phrase_id = phrases.set_index("english").loc[phrase_english, "phrase_id"]
+    app = AppTest.from_function(player_page)
+    app.session_state["open_phrase"] = phrase_id
+    app.run()
+    assert not app.exception
+    return app
+
+
+def button_labels(app: AppTest) -> list[str]:
+    return [button.label for button in app.button]
+
+
+def test_answers_change_with_the_staff_question():
+    labels = button_labels(player_mode_for("Does your elbow hurt?"))
+    assert {"Sí", "No", "Un poco", "Me duele al lanzar"} <= set(labels)
+
+    labels = button_labels(player_mode_for("Are you hungry?"))
+    assert "Tengo hambre" in labels
+    assert "Me duele al lanzar" not in labels
+
+
+def test_pain_question_opens_the_pain_scale():
+    app = player_mode_for("How much does it hurt, from zero to ten?")
+    app.button(key="pain-7").click().run()
+    html = page_html(app)
+    assert "Player reports pain level: 7/10." in html
+    assert "not a diagnosis" in html
+
+    app.button(key="pain-0").click().run()
+    assert "Player reports pain level: 0/10." in page_html(app)
+
+
+def test_body_question_accepts_several_parts():
+    app = player_mode_for("Where does it hurt?")
+    for key in ("body1-B09", "body1-B08", "body1-B06"):
+        app.button(key=key).click().run()
+    assert "Player selects: Shoulder, Elbow, Forearm." in page_html(app)
+
+    app.button(key="body1-B06").click().run()
+    assert "Player selects: Elbow, Forearm." in page_html(app)
+
+
+def test_a_new_question_clears_the_old_answer():
+    app = player_mode_for("Where does it hurt?")
+    app.button(key="body1-B08").click().run()
+    assert "Elbow" in page_html(app)
+
+    phrases, _ = load_phrases()
+    new_id = phrases.set_index("english").loc["Are you hungry?", "phrase_id"]
+    app.session_state["open_phrase"] = new_id
+    app.run()
+    assert "Elbow" not in page_html(app)
+    assert "Tengo hambre" in button_labels(app)
+
+
+def test_clear_button_removes_the_answer():
+    app = player_mode_for("Are you ready?")
+    app.button(key="basic-R001").click().run()
+    next(b for b in app.button if b.label == "Borrar").click().run()
+    assert "Respuesta registrada" not in page_html(app)
 
 
 @pytest.mark.parametrize("status", ["", "Verified", "something-else"])

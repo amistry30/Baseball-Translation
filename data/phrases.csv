@@ -1,184 +1,184 @@
-phrase_id,english,spanish,pronunciation,category,situation,region,slang,slang_explanation,slang_register,verified,reviewed_by,is_medical
-DB001,Are you ready?,¿Estás listo?,ehs-TAHS LEES-toh,Field Instructions,Pre-practice,General Latin American,,,,pending,,false
-DB002,Let's get started.,Vamos a empezar.,BAH-mohs ah ehm-peh-SAHR,Field Instructions,Pre-practice,General Latin American,,,,pending,,false
-DB003,"Everyone, come here.",Vengan todos acá.,BEHN-gahn TOH-dohs ah-KAH,Field Instructions,Pre-practice,General Latin American,,,,pending,,false
-DB004,Get your glove.,Busca tu guante.,BOOS-kah too GWAHN-teh,Field Instructions,Pre-practice,General Latin American,,,,pending,,false
-DB005,Put on your cleats.,Ponte los spikes.,POHN-teh lohs SPYKS,Field Instructions,Pre-practice,Mexico,tacos,"""Tacos"" is a common store name for cleats in Mexico. Needs verification for clubhouse use in each country.",neutral,pending,,false
-DB006,Watch me first.,Mírame primero.,MEE-rah-meh pree-MEH-roh,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB007,Now you try.,Ahora inténtalo tú.,ah-OH-rah een-TEHN-tah-loh too,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB008,Do it again.,Hazlo otra vez.,AHS-loh OH-trah behs,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB009,One more time.,Una vez más.,OO-nah behs mahs,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB010,Slower.,Más despacio.,mahs dehs-PAH-syoh,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB011,Faster.,Más rápido.,mahs RAH-pee-doh,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB012,Stop there.,Para ahí.,PAH-rah ah-EE,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB013,Pick up the balls.,Recojan las bolas.,reh-KOH-hahn lahs BOH-lahs,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB014,Do you understand the drill?,¿Entiendes el ejercicio?,ehn-TYEHN-dehs ehl eh-hehr-SEE-syoh,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB015,Take a water break.,Tomen un descanso para beber agua.,TOH-mehn oon dehs-KAHN-soh PAH-rah beh-BEHR AH-gwah,Field Instructions,During practice,General Latin American,,,,pending,,false
-DB016,You're up next.,Tú eres el próximo.,too EH-rehs ehl PROHK-see-moh,Batting and Hitting,Batting practice,General Latin American,,,,pending,,false
-DB017,Keep your eye on the ball.,No le quites la vista a la bola.,noh leh KEE-tehs lah BEES-tah ah lah BOH-lah,Batting and Hitting,Batting practice,General Latin American,,,,pending,,false
-DB018,Keep your hands back.,Mantén las manos atrás.,mahn-TEHN lahs MAH-nohs ah-TRAHS,Batting and Hitting,Batting practice,General Latin American,,,,pending,,false
-DB019,Shorten your swing.,Acorta el swing.,ah-KOHR-tah ehl sweeng,Batting and Hitting,Batting practice,General Latin American,,,,pending,,false
-DB020,Don't pull your head out.,No saques la cabeza.,noh SAH-kehs lah kah-BEH-sah,Batting and Hitting,Batting practice,General Latin American,,,,pending,,false
-DB021,Use your legs.,Usa las piernas.,OO-sah lahs PYEHR-nahs,Batting and Hitting,Batting practice,General Latin American,,,,pending,,false
-DB022,Hit it to the opposite field.,Batea hacia la banda contraria.,bah-TEH-ah AH-syah lah BAHN-dah kohn-TRAH-ryah,Batting and Hitting,Batting practice,General Latin American,,,,pending,,false
-DB023,Lay down a bunt.,Toca la bola.,TOH-kah lah BOH-lah,Batting and Hitting,Batting practice,General Latin American,plancha,"""Plancha"" and ""toque"" are both listed as nouns for a bunt. No country is given, so check which one your players use.",informal,pending,,false
-DB024,Wait for your pitch.,Espera tu lanzamiento.,ehs-PEH-rah too lahn-sah-MYEHN-toh,Batting and Hitting,In the game,General Latin American,,,,pending,,false
-DB025,Swing at strikes.,Hazles swing a los strikes.,AHS-lehs sweeng ah lohs STRYKS,Batting and Hitting,In the game,General Latin American,,,,pending,,false
-DB026,Look for the fastball.,Busca la recta.,BOOS-kah lah REHK-tah,Batting and Hitting,In the game,General Latin American,,,,pending,,false
-DB027,What pitch did you see?,¿Qué lanzamiento viste?,keh lahn-sah-MYEHN-toh BEES-teh,Batting and Hitting,In the game,General Latin American,,,,pending,,false
-DB028,Great home run!,¡Tremendo jonrón!,treh-MEHN-doh hohn-ROHN,Batting and Hitting,In the game,Dominican Republic,¡Botaste la bola!,"""Botar la bola"" means to hit the ball out of the park. In everyday Dominican speech it also means to do something very well. Similar uses are reported in Cuba.",informal,pending,,false
-DB029,Go warm up in the bullpen.,Ve a calentar al bullpen.,beh ah kah-lehn-TAHR ahl BOOL-pehn,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB030,How does your arm feel today?,¿Cómo sientes el brazo hoy?,KOH-moh SYEHN-tehs ehl BRAH-soh oy,Pitching,Bullpen,General Latin American,,,,pending,,true
-DB031,What pitches do you throw?,¿Qué lanzamientos tiras?,keh lahn-sah-MYEHN-tohs TEE-rahs,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB032,Throw me a fastball.,Tírame una recta.,TEE-rah-meh OO-nah REHK-tah,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB033,Throw me a changeup.,Tírame un cambio.,TEE-rah-meh oon KAHM-byoh,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB034,Throw me a curveball.,Tírame una curva.,TEE-rah-meh OO-nah KOOR-bah,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB035,Throw me a slider.,Tírame un slider.,TEE-rah-meh oon SLY-dehr,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB036,Repeat the same motion.,Repite el mismo movimiento.,reh-PEE-teh ehl MEES-moh moh-bee-MYEHN-toh,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB037,Last five pitches.,Los últimos cinco lanzamientos.,lohs OOL-tee-mohs SEEN-koh lahn-sah-MYEHN-tohs,Pitching,Bullpen,General Latin American,,,,pending,,false
-DB038,Throw strikes.,Tira strikes.,TEE-rah STRYKS,Pitching,On the mound,General Latin American,,,,pending,,false
-DB039,Keep the ball down.,Mantén la bola baja.,mahn-TEHN lah BOH-lah BAH-hah,Pitching,On the mound,General Latin American,,,,pending,,false
-DB040,Throw it inside.,Tírala adentro.,TEE-rah-lah ah-DEHN-troh,Pitching,On the mound,General Latin American,,,,pending,,false
-DB041,Throw it outside.,Tírala afuera.,TEE-rah-lah ah-FWEH-rah,Pitching,On the mound,General Latin American,,,,pending,,false
-DB042,Take your time.,Tómate tu tiempo.,TOH-mah-teh too TYEHM-poh,Pitching,On the mound,General Latin American,,,,pending,,false
-DB043,Watch the runner.,Vigila al corredor.,bee-HEE-lah ahl koh-rreh-DOHR,Pitching,On the mound,General Latin American,,,,pending,,false
-DB044,Trust your catcher.,Confía en tu receptor.,kohn-FEE-ah ehn too reh-sehp-TOHR,Pitching,On the mound,General Latin American,cácher,"Adapted from English ""catcher"" and accepted by Fundéu as a spelling. ""Receptor"" is the standard word.",informal,pending,,false
-DB045,Get back on the mound.,Vuelve al montículo.,BWEHL-beh ahl mohn-TEE-koo-loh,Pitching,On the mound,General Latin American,lomita,"A widely listed nickname for the mound, literally ""little hill"".",informal,pending,,false
-DB046,Get in front of the ball.,Ponte de frente a la bola.,POHN-teh deh FREHN-teh ah lah BOH-lah,Defense,Infield,General Latin American,,,,pending,,false
-DB047,Stay low.,Mantente abajo.,mahn-TEHN-teh ah-BAH-hoh,Defense,Infield,General Latin American,,,,pending,,false
-DB048,Charge the ball.,Ataca la bola.,ah-TAH-kah lah BOH-lah,Defense,Infield,General Latin American,,,,pending,,false
-DB049,Catch it with two hands.,Atrápala con las dos manos.,ah-TRAH-pah-lah kohn lahs dohs MAH-nohs,Defense,Infield,Dominican Republic; Puerto Rico; Cuba,Cógela con las dos manos.,"""Coger"" is an everyday word for grab or catch in the Caribbean, but it is vulgar in Mexico. Use ""atrapar"" or ""agarrar"" with mixed groups. Needs verification.",potentially offensive,pending,,false
-DB050,Good play on the ground ball.,Buena jugada con el roletazo.,BWEH-nah hoo-GAH-dah kohn ehl roh-leh-TAH-soh,Defense,Infield,General Latin American,rola,"One of several words for a ground ball, along with ""rolin"" and ""rodado"". No country is given in the source.",informal,pending,,false
-DB051,Turn the double play.,Haz el doble play.,ahs ehl DOH-bleh play,Defense,Infield,General Latin American,,,,pending,,false
-DB052,Cover first base.,Cubre la primera base.,KOO-breh lah pree-MEH-rah BAH-seh,Defense,Infield,General Latin American,,,,pending,,false
-DB053,Play in.,Juega más adelante.,HWEH-gah mahs ah-deh-LAHN-teh,Defense,Infield,General Latin American,,,,pending,,false
-DB054,Play back.,Juega más atrás.,HWEH-gah mahs ah-TRAHS,Defense,Infield,General Latin American,,,,pending,,false
-DB055,Call for the ball.,Pide la bola.,PEE-deh lah BOH-lah,Defense,Outfield,General Latin American,,,,pending,,false
-DB056,I got it!,¡Mía!,MEE-ah,Defense,Outfield,General Latin American,,,,pending,,false
-DB057,Hit the cutoff man.,Tírale al hombre de corte.,TEE-rah-leh ahl OHM-breh deh KOHR-teh,Defense,Outfield,General Latin American,,,,pending,,false
-DB058,Move to your left.,Muévete a tu izquierda.,MWEH-beh-teh ah too ees-KYEHR-dah,Defense,Outfield,General Latin American,,,,pending,,false
-DB059,Move to your right.,Muévete a tu derecha.,MWEH-beh-teh ah too deh-REH-chah,Defense,Outfield,General Latin American,,,,pending,,false
-DB060,Throw it home.,Tira a home.,TEE-rah ah hohm,Defense,Outfield,General Latin American,,,,pending,,false
-DB061,Back up the throw.,Respalda el tiro.,rehs-PAHL-dah ehl TEE-roh,Defense,Outfield,General Latin American,,,,pending,,false
-DB062,Run hard to first.,Corre duro a primera.,KOH-rreh DOO-roh ah pree-MEH-rah,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB063,Take a bigger lead.,Toma más ventaja.,TOH-mah mahs behn-TAH-hah,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB064,Get back to the base!,¡Regresa a la base!,reh-GREH-sah ah lah BAH-seh,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB065,Watch the pitcher.,Mira al lanzador.,MEE-rah ahl lahn-sah-DOHR,Baserunning,On the bases,General Latin American,pícher,"Adapted from English ""pitcher"" and accepted by Fundéu as a spelling. ""Lanzador"" is the standard word.",informal,pending,,false
-DB066,Steal second.,Róbate la segunda.,ROH-bah-teh lah seh-GOON-dah,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB067,Slide!,¡Deslízate!,dehs-LEE-sah-teh,Baserunning,On the bases,General Latin American,¡Bárrete!,"From ""barrerse"", another common verb for sliding into a base.",informal,pending,,false
-DB068,Tag up.,Haz pisa y corre.,ahs PEE-sah ee KOH-rreh,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB069,Look at the third base coach.,Mira al coach de tercera.,MEE-rah ahl kohch deh tehr-SEH-rah,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB070,Score!,¡Anota!,ah-NOH-tah,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB071,Don't get picked off.,Que no te sorprendan en la base.,keh noh teh sohr-PREHN-dahn ehn lah BAH-seh,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB072,How many outs are there?,¿Cuántos outs hay?,KWAHN-tohs owts ahy,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB073,Do you know the signs?,¿Te sabes las señas?,teh SAH-behs lahs SEH-nyahs,Baserunning,On the bases,General Latin American,,,,pending,,false
-DB074,Warm up first.,Calienta primero.,kah-LYEHN-tah pree-MEH-roh,Strength and Conditioning,Weight room,General Latin American,,,,pending,,false
-DB075,Do three sets of ten.,Haz tres series de diez.,ahs trehs SEH-ryehs deh dyehs,Strength and Conditioning,Weight room,General Latin American,,,,pending,,false
-DB076,Keep your back straight.,Mantén la espalda recta.,mahn-TEHN lah ehs-PAHL-dah REHK-tah,Strength and Conditioning,Weight room,General Latin American,,,,pending,,false
-DB077,Bend your knees.,Dobla las rodillas.,DOH-blah lahs roh-DEE-yahs,Strength and Conditioning,Weight room,General Latin American,,,,pending,,false
-DB078,Use less weight.,Usa menos peso.,OO-sah MEH-nohs PEH-soh,Strength and Conditioning,Weight room,General Latin American,,,,pending,,false
-DB079,Add a little weight.,Agrega un poco de peso.,ah-GREH-gah oon POH-koh deh PEH-soh,Strength and Conditioning,Weight room,General Latin American,,,,pending,,false
-DB080,Do you need a spotter?,¿Necesitas que alguien te ayude con las pesas?,neh-seh-SEE-tahs keh AHL-gyehn teh ah-YOO-deh kohn lahs PEH-sahs,Strength and Conditioning,Weight room,General Latin American,,,,pending,,false
-DB081,Let's stretch.,Vamos a estirar.,BAH-mohs ah ehs-tee-RAHR,Strength and Conditioning,Conditioning,General Latin American,,,,pending,,false
-DB082,Breathe.,Respira.,rehs-PEE-rah,Strength and Conditioning,Conditioning,General Latin American,,,,pending,,false
-DB083,Drink water.,Bebe agua.,BEH-beh AH-gwah,Strength and Conditioning,Conditioning,General Latin American,,,,pending,,false
-DB084,Good job today.,Buen trabajo hoy.,bwehn trah-BAH-hoh oy,Strength and Conditioning,Conditioning,General Latin American,,,,pending,,false
-DB085,Do you need the athletic trainer?,¿Necesitas al entrenador atlético?,neh-seh-SEE-tahs ahl ehn-treh-nah-DOHR aht-LEH-tee-koh,Training Room,Check-in,General Latin American,trainer,"Many clubhouses simply use the English word. Job titles differ by country, so ""entrenador atlético"" also needs verification.",informal,pending,,true
-DB086,Come see me before practice.,Ven a verme antes de la práctica.,behn ah BEHR-meh AHN-tehs deh lah PRAHK-tee-kah,Training Room,Check-in,General Latin American,,,,pending,,true
-DB087,Are you taking any medication?,¿Estás tomando algún medicamento?,ehs-TAHS toh-MAHN-doh ahl-GOON meh-dee-kah-MEHN-toh,Training Room,Check-in,General Latin American,,,,pending,,true
-DB088,Are you allergic to any medication?,¿Eres alérgico a algún medicamento?,EH-rehs ah-LEHR-hee-koh ah ahl-GOON meh-dee-kah-MEHN-toh,Training Room,Check-in,General Latin American,,,,pending,,true
-DB089,"Lie down here, please.","Acuéstate aquí, por favor.","ah-KWEHS-tah-teh ah-KEE, pohr fah-BOHR",Training Room,Treatment,General Latin American,,,,pending,,true
-DB090,"Sit down here, please.","Siéntate aquí, por favor.","SYEHN-tah-teh ah-KEE, pohr fah-BOHR",Training Room,Treatment,General Latin American,,,,pending,,true
-DB091,I'm going to put ice on it.,Voy a ponerte hielo.,boy ah poh-NEHR-teh YEH-loh,Training Room,Treatment,General Latin American,,,,pending,,true
-DB092,I'm going to tape your ankle.,Voy a vendarte el tobillo.,boy ah behn-DAHR-teh ehl toh-BEE-yoh,Training Room,Treatment,General Latin American,,,,pending,,true
-DB093,Tell me if this hurts.,Dime si esto te duele.,DEE-meh see EHS-toh teh DWEH-leh,Training Room,Treatment,General Latin American,,,,pending,,true
-DB094,Leave the ice on for fifteen minutes.,Déjate el hielo por quince minutos.,DEH-hah-teh ehl YEH-loh pohr KEEN-seh mee-NOO-tohs,Training Room,Treatment,General Latin American,,,,pending,,true
-DB095,Come back tomorrow for treatment.,Regresa mañana para el tratamiento.,reh-GREH-sah mah-NYAH-nah PAH-rah ehl trah-tah-MYEHN-toh,Training Room,Treatment,General Latin American,,,,pending,,true
-DB096,Do your exercises every day.,Haz tus ejercicios todos los días.,ahs toos eh-hehr-SEE-syohs TOH-dohs lohs DEE-ahs,Training Room,Treatment,General Latin American,,,,pending,,true
-DB097,We're going to call an interpreter.,Vamos a llamar a un intérprete.,BAH-mohs ah yah-MAHR ah oon een-TEHR-preh-teh,Training Room,Treatment,General Latin American,,,,pending,,true
-DB098,Does it hurt?,¿Te duele?,teh DWEH-leh,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB099,Where does it hurt?,¿Dónde te duele?,DOHN-deh teh DWEH-leh,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB100,Point to where it hurts.,Señala dónde te duele.,seh-NYAH-lah DOHN-deh teh DWEH-leh,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB101,When did the pain start?,¿Cuándo empezó el dolor?,KWAHN-doh ehm-peh-SOH ehl doh-LOHR,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB102,"How much does it hurt, from zero to ten?","¿Cuánto te duele, de cero a diez?","KWAHN-toh teh DWEH-leh, deh SEH-roh ah dyehs",Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB103,Is the pain getting better?,¿Está mejorando el dolor?,ehs-TAH meh-hoh-RAHN-doh ehl doh-LOHR,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB104,Is the pain getting worse?,¿Está empeorando el dolor?,ehs-TAH ehm-peh-oh-RAHN-doh ehl doh-LOHR,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB105,Does it hurt when you move?,¿Te duele cuando te mueves?,teh DWEH-leh KWAHN-doh teh MWEH-behs,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB106,Does it hurt when you run?,¿Te duele cuando corres?,teh DWEH-leh KWAHN-doh KOH-rrehs,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB107,Have you had this injury before?,¿Has tenido esta lesión antes?,ahs teh-NEE-doh EHS-tah leh-SYOHN AHN-tehs,Injury and Pain Communication,Pain check,General Latin American,,,,pending,,true
-DB108,Does your elbow hurt?,¿Te duele el codo?,teh DWEH-leh ehl KOH-doh,Injury and Pain Communication,Arm discomfort,General Latin American,,,,pending,,true
-DB109,Does your shoulder hurt?,¿Te duele el hombro?,teh DWEH-leh ehl OHM-broh,Injury and Pain Communication,Arm discomfort,General Latin American,,,,pending,,true
-DB110,Does it hurt when you throw?,¿Te duele al lanzar?,teh DWEH-leh ahl lahn-SAHR,Injury and Pain Communication,Arm discomfort,General Latin American,,,,pending,,true
-DB111,Can you move your arm?,¿Puedes mover el brazo?,PWEH-dehs moh-BEHR ehl BRAH-soh,Injury and Pain Communication,Arm discomfort,General Latin American,,,,pending,,true
-DB112,Did you feel something pop?,¿Sentiste un chasquido?,sehn-TEES-teh oon chahs-KEE-doh,Injury and Pain Communication,Arm discomfort,General Latin American,,,,pending,,true
-DB113,Is your hand numb?,¿Tienes la mano entumecida?,TYEH-nehs lah MAH-noh ehn-too-meh-SEE-dah,Injury and Pain Communication,Arm discomfort,General Latin American,,,,pending,,true
-DB114,Stop throwing.,Deja de lanzar.,DEH-hah deh lahn-SAHR,Injury and Pain Communication,Arm discomfort,General Latin American,,,,pending,,true
-DB115,Does your knee hurt?,¿Te duele la rodilla?,teh DWEH-leh lah roh-DEE-yah,Injury and Pain Communication,Leg discomfort,General Latin American,,,,pending,,true
-DB116,Can you put weight on your foot?,¿Puedes apoyar el pie?,PWEH-dehs ah-poh-YAHR ehl pyeh,Injury and Pain Communication,Leg discomfort,General Latin American,,,,pending,,true
-DB117,Is it swollen?,¿Está hinchado?,ehs-TAH een-CHAH-doh,Injury and Pain Communication,Leg discomfort,General Latin American,,,,pending,,true
-DB118,Do you need medical attention?,¿Necesitas atención médica?,neh-seh-SEE-tahs ah-tehn-SYOHN MEH-dee-kah,Injury and Pain Communication,Urgent care,General Latin American,,,,pending,,true
-DB119,Did you hit your head?,¿Te golpeaste la cabeza?,teh gohl-peh-AHS-teh lah kah-BEH-sah,Injury and Pain Communication,Urgent care,General Latin American,,,,pending,,true
-DB120,Do you feel dizzy?,¿Te sientes mareado?,teh SYEHN-tehs mah-reh-AH-doh,Injury and Pain Communication,Urgent care,General Latin American,,,,pending,,true
-DB121,Are you having trouble breathing?,¿Tienes dificultad para respirar?,TYEH-nehs dee-fee-kool-TAHD PAH-rah rehs-pee-RAHR,Injury and Pain Communication,Urgent care,General Latin American,,,,pending,,true
-DB122,Don't move. Help is coming.,No te muevas. Ya viene la ayuda.,"noh teh MWEH-bahs, yah BYEH-neh lah ah-YOO-dah",Injury and Pain Communication,Urgent care,General Latin American,,,,pending,,true
-DB123,The bus leaves at eight.,El autobús sale a las ocho.,ehl ow-toh-BOOS SAH-leh ah lahs OH-choh,Travel and Scheduling,Team travel,Dominican Republic; Puerto Rico; Cuba,guagua,"The everyday word for bus in all three places. Use ""autobús"" with mixed groups.",neutral,pending,,false
-DB124,We're riding the bus together.,Vamos juntos en el autobús.,BAH-mohs HOON-tohs ehn ehl ow-toh-BOOS,Travel and Scheduling,Team travel,Mexico,camión,"In Mexico ""camión"" is an everyday word for bus. In most other countries it means truck.",neutral,pending,,false
-DB125,Don't be late.,No llegues tarde.,noh YEH-gehs TAHR-deh,Travel and Scheduling,Team travel,General Latin American,,,,pending,,false
-DB126,Bring your passport.,Trae tu pasaporte.,TRAH-eh too pah-sah-POHR-teh,Travel and Scheduling,Team travel,General Latin American,,,,pending,,false
-DB127,We're leaving soon.,Nos vamos pronto.,nohs BAH-mohs PROHN-toh,Travel and Scheduling,Team travel,Mexico; Venezuela,ahorita,"""Ahorita"" often means right now or very soon here, but in the Dominican Republic and Puerto Rico it often means later. Give a clock time instead. Needs verification.",informal,pending,,false
-DB128,Your flight is tomorrow.,Tu vuelo es mañana.,too BWEH-loh ehs mah-NYAH-nah,Travel and Scheduling,Team travel,General Latin American,,,,pending,,false
-DB129,Practice starts at nine.,La práctica empieza a las nueve.,lah PRAHK-tee-kah ehm-PYEH-sah ah lahs NWEH-beh,Travel and Scheduling,Daily schedule,General Latin American,,,,pending,,false
-DB130,Be here at seven in the morning.,Llega aquí a las siete de la mañana.,YEH-gah ah-KEE ah lahs SYEH-teh deh lah mah-NYAH-nah,Travel and Scheduling,Daily schedule,General Latin American,,,,pending,,false
-DB131,There's a meeting at two.,Hay una reunión a las dos.,ahy OO-nah reh-oo-NYOHN ah lahs dohs,Travel and Scheduling,Daily schedule,General Latin American,,,,pending,,false
-DB132,Tomorrow is a day off.,Mañana es día libre.,mah-NYAH-nah ehs DEE-ah LEE-breh,Travel and Scheduling,Daily schedule,General Latin American,,,,pending,,false
-DB133,The game was postponed.,El juego fue pospuesto.,ehl HWEH-goh fweh pohs-PWEHS-toh,Travel and Scheduling,Daily schedule,General Latin American,,,,pending,,false
-DB134,The schedule changed.,Cambió el horario.,kahm-BYOH ehl oh-RAH-ryoh,Travel and Scheduling,Daily schedule,General Latin American,,,,pending,,false
-DB135,This is your room.,Este es tu cuarto.,EHS-teh ehs too KWAHR-toh,Housing and Food,Housing,General Latin American,,,,pending,,false
-DB136,Here is your key.,Aquí está tu llave.,ah-KEE ehs-TAH too YAH-beh,Housing and Food,Housing,General Latin American,,,,pending,,false
-DB137,Do you need anything for your apartment?,¿Necesitas algo para tu apartamento?,neh-seh-SEE-tahs AHL-goh PAH-rah too ah-pahr-tah-MEHN-toh,Housing and Food,Housing,General Latin American,,,,pending,,false
-DB138,Is something broken?,¿Hay algo roto?,ahy AHL-goh ROH-toh,Housing and Food,Housing,General Latin American,,,,pending,,false
-DB139,Are you hungry?,¿Tienes hambre?,TYEH-nehs AHM-breh,Housing and Food,Meals,General Latin American,,,,pending,,false
-DB140,Lunch is ready.,El almuerzo está listo.,ehl ahl-MWEHR-soh ehs-TAH LEES-toh,Housing and Food,Meals,General Latin American,,,,pending,,false
-DB141,Do you have any food allergies?,¿Tienes alguna alergia a la comida?,TYEH-nehs ahl-GOO-nah ah-LEHR-hyah ah lah koh-MEE-dah,Housing and Food,Meals,General Latin American,,,,pending,,true
-DB142,Would you like rice and beans?,¿Quieres arroz con frijoles?,KYEH-rehs ah-RROHS kohn free-HOH-lehs,Housing and Food,Meals,Dominican Republic; Puerto Rico,habichuelas,The usual word for beans in both places. Needs verification.,neutral,pending,,false
-DB143,We have chicken and beans.,Hay pollo y frijoles.,ahy POH-yoh ee free-HOH-lehs,Housing and Food,Meals,Venezuela,caraotas,"The usual word for beans in Venezuela, especially black beans. Needs verification.",neutral,pending,,false
-DB144,Would you like a banana?,¿Quieres un banano?,KYEH-rehs oon bah-NAH-noh,Housing and Food,Meals,Dominican Republic,guineo,"The everyday word for a banana. ""Plátano"" usually means a cooking plantain there.",neutral,pending,,false
-DB145,Take a banana for the trip.,Llévate un banano para el viaje.,YEH-bah-teh oon bah-NAH-noh PAH-rah ehl BYAH-heh,Housing and Food,Meals,Venezuela,cambur,"The everyday word for a banana, used only in Venezuela.",neutral,pending,,false
-DB146,This is your locker.,Este es tu casillero.,EHS-teh ehs too kah-see-YEH-roh,Clubhouse Operations,Equipment and laundry,General Latin American,,,,pending,,false
-DB147,Put your dirty clothes here.,Pon la ropa sucia aquí.,pohn lah ROH-pah SOO-syah ah-KEE,Clubhouse Operations,Equipment and laundry,General Latin American,,,,pending,,false
-DB148,What size do you wear?,¿Qué talla usas?,keh TAH-yah OO-sahs,Clubhouse Operations,Equipment and laundry,General Latin American,,,,pending,,false
-DB149,Do you need a new bat?,¿Necesitas un bate nuevo?,neh-seh-SEE-tahs oon BAH-teh NWEH-boh,Clubhouse Operations,Equipment and laundry,General Latin American,,,,pending,,false
-DB150,Throw it in the trash can.,Échalo en el bote de basura.,EH-chah-loh ehn ehl BOH-teh deh bah-SOO-rah,Clubhouse Operations,Equipment and laundry,Dominican Republic; Puerto Rico,zafacón,The everyday word for a trash can in both places.,neutral,pending,,false
-DB151,"Sign here, please.","Firma aquí, por favor.","FEER-mah ah-KEE, pohr fah-BOHR",Clubhouse Operations,Team business,General Latin American,,,,pending,,false
-DB152,The manager wants to talk to you.,El mánager quiere hablar contigo.,ehl MAH-nah-jehr KYEH-reh ah-BLAHR kohn-TEE-goh,Clubhouse Operations,Team business,General Latin American,,,,pending,,false
-DB153,"Go to the office, please.","Ve a la oficina, por favor.","beh ah lah oh-fee-SEE-nah, pohr fah-BOHR",Clubhouse Operations,Team business,General Latin American,,,,pending,,false
-DB154,"Phones away, please.","Guarden los teléfonos, por favor.","GWAHR-dehn lohs teh-LEH-foh-nohs, pohr fah-BOHR",Clubhouse Operations,Team business,General Latin American,,,,pending,,false
-DB155,Good job!,¡Buen trabajo!,bwehn trah-BAH-hoh,Encouragement and Motivation,After a good play,Puerto Rico,¡Wepa!,A cheer of excitement or approval. Fine in a friendly setting.,informal,pending,,false
-DB156,That was awesome!,¡Eso estuvo increíble!,EH-soh ehs-TOO-boh een-kreh-EE-bleh,Encouragement and Motivation,After a good play,Puerto Rico,brutal,"Usually positive in Puerto Rico, meaning awesome. Its literal meaning is ""brutal"", so check before using it with players from elsewhere.",informal,pending,,false
-DB157,"Great, I like it.","Muy bien, me gusta.","mwee byehn, meh GOOS-tah",Encouragement and Motivation,After a good play,Venezuela,chévere,Means cool or great. Also used in Puerto Rico.,informal,pending,,false
-DB158,"Nice work, that looks great.","Buen trabajo, se ve muy bien.","bwehn trah-BAH-hoh, seh beh mwee byehn",Encouragement and Motivation,After a good play,Dominican Republic,nítido,"Means great or cool, mostly among younger speakers.",informal,pending,,false
-DB159,You can do it.,Tú puedes.,too PWEH-dehs,Encouragement and Motivation,Keep going,General Latin American,,,,pending,,false
-DB160,Keep working hard.,Sigue trabajando duro.,SEE-geh trah-bah-HAHN-doh DOO-roh,Encouragement and Motivation,Keep going,General Latin American,,,,pending,,false
-DB161,Give it your best.,Da lo mejor de ti.,dah loh meh-HOHR deh tee,Encouragement and Motivation,Keep going,Mexico,Échale ganas.,Encourages someone to try hard. Needs verification.,informal,pending,,false
-DB162,"Go ahead, do it.","Adelante, hazlo.","ah-deh-LAHN-teh, AHS-loh",Encouragement and Motivation,Keep going,Colombia,Hágale.,"A conversational ""go ahead"", documented in Medellín. Usage on the Caribbean coast needs verification.",informal,pending,,false
-DB163,Stay focused.,Mantente concentrado.,mahn-TEHN-teh kohn-sehn-TRAH-doh,Encouragement and Motivation,Keep going,General Latin American,,,,pending,,false
-DB164,I believe in you.,Creo en ti.,KREH-oh ehn tee,Encouragement and Motivation,Keep going,General Latin American,,,,pending,,false
-DB165,You're getting better every day.,Estás mejorando cada día.,ehs-TAHS meh-hoh-RAHN-doh KAH-dah DEE-ah,Encouragement and Motivation,Keep going,General Latin American,,,,pending,,false
-DB166,Good morning.,Buenos días.,BWEH-nohs DEE-ahs,Everyday Conversation,Greetings,General Latin American,,,,pending,,false
-DB167,How are you?,¿Cómo estás?,KOH-moh ehs-TAHS,Everyday Conversation,Greetings,Dominican Republic,¿Qué lo que?,"A casual ""what's up?"" among friends. Too casual for a serious talk.",informal,pending,,false
-DB168,What's going on?,¿Qué pasa?,keh PAH-sah,Everyday Conversation,Greetings,Cuba,¿Qué bolá?,A very common casual greeting among Cubans.,informal,pending,,false
-DB169,Nice to meet you.,Mucho gusto.,MOO-choh GOOS-toh,Everyday Conversation,Greetings,General Latin American,,,,pending,,false
-DB170,What's your name?,¿Cómo te llamas?,KOH-moh teh YAH-mahs,Everyday Conversation,Greetings,General Latin American,,,,pending,,false
-DB171,See you tomorrow.,Hasta mañana.,AHS-tah mah-NYAH-nah,Everyday Conversation,Greetings,General Latin American,,,,pending,,false
-DB172,Where are you from?,¿De dónde eres?,deh DOHN-deh EH-rehs,Everyday Conversation,Getting to know a player,General Latin American,,,,pending,,false
-DB173,How is your family?,¿Cómo está tu familia?,KOH-moh ehs-TAH too fah-MEE-lyah,Everyday Conversation,Getting to know a player,General Latin American,,,,pending,,false
-DB174,He's a good friend.,Es un buen amigo.,ehs oon bwehn ah-MEE-goh,Everyday Conversation,Getting to know a player,Venezuela,pana,Means friend or buddy. Also used in the Dominican Republic.,informal,pending,,false
-DB175,"Hey, man.","Hola, amigo.","OH-lah, ah-MEE-goh",Everyday Conversation,Getting to know a player,Venezuela,chamo,"Similar to ""dude"". Coming from staff it can sound forced, so it is mainly useful to recognize.",informal,pending,,false
-DB176,"Hey, buddy.","Hola, compañero.","OH-lah, kohm-pah-NYEH-roh",Everyday Conversation,Getting to know a player,Cuba,asere,Used between friends. Not suitable for formal settings.,informal,pending,,false
-DB177,"What's up, friend?","¿Qué tal, amigo?","keh tahl, ah-MEE-goh",Everyday Conversation,Getting to know a player,Colombia,parce,"Used between friends, especially around Medellín. Less typical of the Caribbean coast. Needs verification.",informal,pending,,false
-DB178,He's street-smart.,Es muy astuto.,ehs mwee ahs-TOO-toh,Everyday Conversation,Getting to know a player,Dominican Republic,tíguere,"Can be admiring, but can also call someone a hustler. Learn to recognize it; do not use it to describe a player.",potentially offensive,pending,,false
-DB179,Can you repeat that?,¿Puedes repetir eso?,PWEH-dehs reh-peh-TEER EH-soh,Everyday Conversation,Clear communication,General Latin American,,,,pending,,false
-DB180,I'm learning Spanish.,Estoy aprendiendo español.,ehs-TOY ah-prehn-DYEHN-doh ehs-pah-NYOHL,Everyday Conversation,Clear communication,General Latin American,,,,pending,,false
-DB181,Do you have any questions?,¿Tienes alguna pregunta?,TYEH-nehs ahl-GOO-nah preh-GOON-tah,Everyday Conversation,Clear communication,General Latin American,,,,pending,,false
-DB182,Do you want an interpreter?,¿Quieres un intérprete?,KYEH-rehs oon een-TEHR-preh-teh,Everyday Conversation,Clear communication,General Latin American,,,,pending,,false
-DB183,Thank you.,Gracias.,GRAH-syahs,Everyday Conversation,Clear communication,General Latin American,,,,pending,,false
+phrase_id,english,spanish,pronunciation,category,situation,answer_with,region,slang,slang_explanation,slang_register,verified,reviewed_by,is_medical
+DB001,Are you ready?,¿Estás listo?,ehs-TAHS LEES-toh,Field Instructions,Pre-practice,,General Latin American,,,,pending,,false
+DB002,Let's get started.,Vamos a empezar.,BAH-mohs ah ehm-peh-SAHR,Field Instructions,Pre-practice,,General Latin American,,,,pending,,false
+DB003,"Everyone, come here.",Vengan todos acá.,BEHN-gahn TOH-dohs ah-KAH,Field Instructions,Pre-practice,,General Latin American,,,,pending,,false
+DB004,Get your glove.,Busca tu guante.,BOOS-kah too GWAHN-teh,Field Instructions,Pre-practice,,General Latin American,,,,pending,,false
+DB005,Put on your cleats.,Ponte los spikes.,POHN-teh lohs SPYKS,Field Instructions,Pre-practice,,Mexico,tacos,"""Tacos"" is a common store name for cleats in Mexico. Needs verification for clubhouse use in each country.",neutral,pending,,false
+DB006,Watch me first.,Mírame primero.,MEE-rah-meh pree-MEH-roh,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB007,Now you try.,Ahora inténtalo tú.,ah-OH-rah een-TEHN-tah-loh too,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB008,Do it again.,Hazlo otra vez.,AHS-loh OH-trah behs,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB009,One more time.,Una vez más.,OO-nah behs mahs,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB010,Slower.,Más despacio.,mahs dehs-PAH-syoh,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB011,Faster.,Más rápido.,mahs RAH-pee-doh,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB012,Stop there.,Para ahí.,PAH-rah ah-EE,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB013,Pick up the balls.,Recojan las bolas.,reh-KOH-hahn lahs BOH-lahs,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB014,Do you understand the drill?,¿Entiendes el ejercicio?,ehn-TYEHN-dehs ehl eh-hehr-SEE-syoh,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB015,Take a water break.,Tomen un descanso para beber agua.,TOH-mehn oon dehs-KAHN-soh PAH-rah beh-BEHR AH-gwah,Field Instructions,During practice,,General Latin American,,,,pending,,false
+DB016,You're up next.,Tú eres el próximo.,too EH-rehs ehl PROHK-see-moh,Batting and Hitting,Batting practice,,General Latin American,,,,pending,,false
+DB017,Keep your eye on the ball.,No le quites la vista a la bola.,noh leh KEE-tehs lah BEES-tah ah lah BOH-lah,Batting and Hitting,Batting practice,,General Latin American,,,,pending,,false
+DB018,Keep your hands back.,Mantén las manos atrás.,mahn-TEHN lahs MAH-nohs ah-TRAHS,Batting and Hitting,Batting practice,,General Latin American,,,,pending,,false
+DB019,Shorten your swing.,Acorta el swing.,ah-KOHR-tah ehl sweeng,Batting and Hitting,Batting practice,,General Latin American,,,,pending,,false
+DB020,Don't pull your head out.,No saques la cabeza.,noh SAH-kehs lah kah-BEH-sah,Batting and Hitting,Batting practice,,General Latin American,,,,pending,,false
+DB021,Use your legs.,Usa las piernas.,OO-sah lahs PYEHR-nahs,Batting and Hitting,Batting practice,,General Latin American,,,,pending,,false
+DB022,Hit it to the opposite field.,Batea hacia la banda contraria.,bah-TEH-ah AH-syah lah BAHN-dah kohn-TRAH-ryah,Batting and Hitting,Batting practice,,General Latin American,,,,pending,,false
+DB023,Lay down a bunt.,Toca la bola.,TOH-kah lah BOH-lah,Batting and Hitting,Batting practice,,General Latin American,plancha,"""Plancha"" and ""toque"" are both listed as nouns for a bunt. No country is given, so check which one your players use.",informal,pending,,false
+DB024,Wait for your pitch.,Espera tu lanzamiento.,ehs-PEH-rah too lahn-sah-MYEHN-toh,Batting and Hitting,In the game,,General Latin American,,,,pending,,false
+DB025,Swing at strikes.,Hazles swing a los strikes.,AHS-lehs sweeng ah lohs STRYKS,Batting and Hitting,In the game,,General Latin American,,,,pending,,false
+DB026,Look for the fastball.,Busca la recta.,BOOS-kah lah REHK-tah,Batting and Hitting,In the game,,General Latin American,,,,pending,,false
+DB027,What pitch did you see?,¿Qué lanzamiento viste?,keh lahn-sah-MYEHN-toh BEES-teh,Batting and Hitting,In the game,,General Latin American,,,,pending,,false
+DB028,Great home run!,¡Tremendo jonrón!,treh-MEHN-doh hohn-ROHN,Batting and Hitting,In the game,,Dominican Republic,¡Botaste la bola!,"""Botar la bola"" means to hit the ball out of the park. In everyday Dominican speech it also means to do something very well. Similar uses are reported in Cuba.",informal,pending,,false
+DB029,Go warm up in the bullpen.,Ve a calentar al bullpen.,beh ah kah-lehn-TAHR ahl BOOL-pehn,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB030,How does your arm feel today?,¿Cómo sientes el brazo hoy?,KOH-moh SYEHN-tehs ehl BRAH-soh oy,Pitching,Bullpen,,General Latin American,,,,pending,,true
+DB031,What pitches do you throw?,¿Qué lanzamientos tiras?,keh lahn-sah-MYEHN-tohs TEE-rahs,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB032,Throw me a fastball.,Tírame una recta.,TEE-rah-meh OO-nah REHK-tah,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB033,Throw me a changeup.,Tírame un cambio.,TEE-rah-meh oon KAHM-byoh,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB034,Throw me a curveball.,Tírame una curva.,TEE-rah-meh OO-nah KOOR-bah,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB035,Throw me a slider.,Tírame un slider.,TEE-rah-meh oon SLY-dehr,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB036,Repeat the same motion.,Repite el mismo movimiento.,reh-PEE-teh ehl MEES-moh moh-bee-MYEHN-toh,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB037,Last five pitches.,Los últimos cinco lanzamientos.,lohs OOL-tee-mohs SEEN-koh lahn-sah-MYEHN-tohs,Pitching,Bullpen,,General Latin American,,,,pending,,false
+DB038,Throw strikes.,Tira strikes.,TEE-rah STRYKS,Pitching,On the mound,,General Latin American,,,,pending,,false
+DB039,Keep the ball down.,Mantén la bola baja.,mahn-TEHN lah BOH-lah BAH-hah,Pitching,On the mound,,General Latin American,,,,pending,,false
+DB040,Throw it inside.,Tírala adentro.,TEE-rah-lah ah-DEHN-troh,Pitching,On the mound,,General Latin American,,,,pending,,false
+DB041,Throw it outside.,Tírala afuera.,TEE-rah-lah ah-FWEH-rah,Pitching,On the mound,,General Latin American,,,,pending,,false
+DB042,Take your time.,Tómate tu tiempo.,TOH-mah-teh too TYEHM-poh,Pitching,On the mound,,General Latin American,,,,pending,,false
+DB043,Watch the runner.,Vigila al corredor.,bee-HEE-lah ahl koh-rreh-DOHR,Pitching,On the mound,,General Latin American,,,,pending,,false
+DB044,Trust your catcher.,Confía en tu receptor.,kohn-FEE-ah ehn too reh-sehp-TOHR,Pitching,On the mound,,General Latin American,cácher,"Adapted from English ""catcher"" and accepted by Fundéu as a spelling. ""Receptor"" is the standard word.",informal,pending,,false
+DB045,Get back on the mound.,Vuelve al montículo.,BWEHL-beh ahl mohn-TEE-koo-loh,Pitching,On the mound,,General Latin American,lomita,"A widely listed nickname for the mound, literally ""little hill"".",informal,pending,,false
+DB046,Get in front of the ball.,Ponte de frente a la bola.,POHN-teh deh FREHN-teh ah lah BOH-lah,Defense,Infield,,General Latin American,,,,pending,,false
+DB047,Stay low.,Mantente abajo.,mahn-TEHN-teh ah-BAH-hoh,Defense,Infield,,General Latin American,,,,pending,,false
+DB048,Charge the ball.,Ataca la bola.,ah-TAH-kah lah BOH-lah,Defense,Infield,,General Latin American,,,,pending,,false
+DB049,Catch it with two hands.,Atrápala con las dos manos.,ah-TRAH-pah-lah kohn lahs dohs MAH-nohs,Defense,Infield,,Dominican Republic; Puerto Rico; Cuba,Cógela con las dos manos.,"""Coger"" is an everyday word for grab or catch in the Caribbean, but it is vulgar in Mexico. Use ""atrapar"" or ""agarrar"" with mixed groups. Needs verification.",potentially offensive,pending,,false
+DB050,Good play on the ground ball.,Buena jugada con el roletazo.,BWEH-nah hoo-GAH-dah kohn ehl roh-leh-TAH-soh,Defense,Infield,,General Latin American,rola,"One of several words for a ground ball, along with ""rolin"" and ""rodado"". No country is given in the source.",informal,pending,,false
+DB051,Turn the double play.,Haz el doble play.,ahs ehl DOH-bleh play,Defense,Infield,,General Latin American,,,,pending,,false
+DB052,Cover first base.,Cubre la primera base.,KOO-breh lah pree-MEH-rah BAH-seh,Defense,Infield,,General Latin American,,,,pending,,false
+DB053,Play in.,Juega más adelante.,HWEH-gah mahs ah-deh-LAHN-teh,Defense,Infield,,General Latin American,,,,pending,,false
+DB054,Play back.,Juega más atrás.,HWEH-gah mahs ah-TRAHS,Defense,Infield,,General Latin American,,,,pending,,false
+DB055,Call for the ball.,Pide la bola.,PEE-deh lah BOH-lah,Defense,Outfield,,General Latin American,,,,pending,,false
+DB056,I got it!,¡Mía!,MEE-ah,Defense,Outfield,,General Latin American,,,,pending,,false
+DB057,Hit the cutoff man.,Tírale al hombre de corte.,TEE-rah-leh ahl OHM-breh deh KOHR-teh,Defense,Outfield,,General Latin American,,,,pending,,false
+DB058,Move to your left.,Muévete a tu izquierda.,MWEH-beh-teh ah too ees-KYEHR-dah,Defense,Outfield,,General Latin American,,,,pending,,false
+DB059,Move to your right.,Muévete a tu derecha.,MWEH-beh-teh ah too deh-REH-chah,Defense,Outfield,,General Latin American,,,,pending,,false
+DB060,Throw it home.,Tira a home.,TEE-rah ah hohm,Defense,Outfield,,General Latin American,,,,pending,,false
+DB061,Back up the throw.,Respalda el tiro.,rehs-PAHL-dah ehl TEE-roh,Defense,Outfield,,General Latin American,,,,pending,,false
+DB062,Run hard to first.,Corre duro a primera.,KOH-rreh DOO-roh ah pree-MEH-rah,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB063,Take a bigger lead.,Toma más ventaja.,TOH-mah mahs behn-TAH-hah,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB064,Get back to the base!,¡Regresa a la base!,reh-GREH-sah ah lah BAH-seh,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB065,Watch the pitcher.,Mira al lanzador.,MEE-rah ahl lahn-sah-DOHR,Baserunning,On the bases,,General Latin American,pícher,"Adapted from English ""pitcher"" and accepted by Fundéu as a spelling. ""Lanzador"" is the standard word.",informal,pending,,false
+DB066,Steal second.,Róbate la segunda.,ROH-bah-teh lah seh-GOON-dah,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB067,Slide!,¡Deslízate!,dehs-LEE-sah-teh,Baserunning,On the bases,,General Latin American,¡Bárrete!,"From ""barrerse"", another common verb for sliding into a base.",informal,pending,,false
+DB068,Tag up.,Haz pisa y corre.,ahs PEE-sah ee KOH-rreh,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB069,Look at the third base coach.,Mira al coach de tercera.,MEE-rah ahl kohch deh tehr-SEH-rah,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB070,Score!,¡Anota!,ah-NOH-tah,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB071,Don't get picked off.,Que no te sorprendan en la base.,keh noh teh sohr-PREHN-dahn ehn lah BAH-seh,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB072,How many outs are there?,¿Cuántos outs hay?,KWAHN-tohs owts ahy,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB073,Do you know the signs?,¿Te sabes las señas?,teh SAH-behs lahs SEH-nyahs,Baserunning,On the bases,,General Latin American,,,,pending,,false
+DB074,Warm up first.,Calienta primero.,kah-LYEHN-tah pree-MEH-roh,Strength and Conditioning,Weight room,,General Latin American,,,,pending,,false
+DB075,Do three sets of ten.,Haz tres series de diez.,ahs trehs SEH-ryehs deh dyehs,Strength and Conditioning,Weight room,,General Latin American,,,,pending,,false
+DB076,Keep your back straight.,Mantén la espalda recta.,mahn-TEHN lah ehs-PAHL-dah REHK-tah,Strength and Conditioning,Weight room,,General Latin American,,,,pending,,false
+DB077,Bend your knees.,Dobla las rodillas.,DOH-blah lahs roh-DEE-yahs,Strength and Conditioning,Weight room,,General Latin American,,,,pending,,false
+DB078,Use less weight.,Usa menos peso.,OO-sah MEH-nohs PEH-soh,Strength and Conditioning,Weight room,,General Latin American,,,,pending,,false
+DB079,Add a little weight.,Agrega un poco de peso.,ah-GREH-gah oon POH-koh deh PEH-soh,Strength and Conditioning,Weight room,,General Latin American,,,,pending,,false
+DB080,Do you need a spotter?,¿Necesitas que alguien te ayude con las pesas?,neh-seh-SEE-tahs keh AHL-gyehn teh ah-YOO-deh kohn lahs PEH-sahs,Strength and Conditioning,Weight room,,General Latin American,,,,pending,,false
+DB081,Let's stretch.,Vamos a estirar.,BAH-mohs ah ehs-tee-RAHR,Strength and Conditioning,Conditioning,,General Latin American,,,,pending,,false
+DB082,Breathe.,Respira.,rehs-PEE-rah,Strength and Conditioning,Conditioning,,General Latin American,,,,pending,,false
+DB083,Drink water.,Bebe agua.,BEH-beh AH-gwah,Strength and Conditioning,Conditioning,,General Latin American,,,,pending,,false
+DB084,Good job today.,Buen trabajo hoy.,bwehn trah-BAH-hoh oy,Strength and Conditioning,Conditioning,,General Latin American,,,,pending,,false
+DB085,Do you need the athletic trainer?,¿Necesitas al entrenador atlético?,neh-seh-SEE-tahs ahl ehn-treh-nah-DOHR aht-LEH-tee-koh,Training Room,Check-in,,General Latin American,trainer,"Many clubhouses simply use the English word. Job titles differ by country, so ""entrenador atlético"" also needs verification.",informal,pending,,true
+DB086,Come see me before practice.,Ven a verme antes de la práctica.,behn ah BEHR-meh AHN-tehs deh lah PRAHK-tee-kah,Training Room,Check-in,,General Latin American,,,,pending,,true
+DB087,Are you taking any medication?,¿Estás tomando algún medicamento?,ehs-TAHS toh-MAHN-doh ahl-GOON meh-dee-kah-MEHN-toh,Training Room,Check-in,,General Latin American,,,,pending,,true
+DB088,Are you allergic to any medication?,¿Eres alérgico a algún medicamento?,EH-rehs ah-LEHR-hee-koh ah ahl-GOON meh-dee-kah-MEHN-toh,Training Room,Check-in,,General Latin American,,,,pending,,true
+DB089,"Lie down here, please.","Acuéstate aquí, por favor.","ah-KWEHS-tah-teh ah-KEE, pohr fah-BOHR",Training Room,Treatment,,General Latin American,,,,pending,,true
+DB090,"Sit down here, please.","Siéntate aquí, por favor.","SYEHN-tah-teh ah-KEE, pohr fah-BOHR",Training Room,Treatment,,General Latin American,,,,pending,,true
+DB091,I'm going to put ice on it.,Voy a ponerte hielo.,boy ah poh-NEHR-teh YEH-loh,Training Room,Treatment,,General Latin American,,,,pending,,true
+DB092,I'm going to tape your ankle.,Voy a vendarte el tobillo.,boy ah behn-DAHR-teh ehl toh-BEE-yoh,Training Room,Treatment,,General Latin American,,,,pending,,true
+DB093,Tell me if this hurts.,Dime si esto te duele.,DEE-meh see EHS-toh teh DWEH-leh,Training Room,Treatment,,General Latin American,,,,pending,,true
+DB094,Leave the ice on for fifteen minutes.,Déjate el hielo por quince minutos.,DEH-hah-teh ehl YEH-loh pohr KEEN-seh mee-NOO-tohs,Training Room,Treatment,,General Latin American,,,,pending,,true
+DB095,Come back tomorrow for treatment.,Regresa mañana para el tratamiento.,reh-GREH-sah mah-NYAH-nah PAH-rah ehl trah-tah-MYEHN-toh,Training Room,Treatment,,General Latin American,,,,pending,,true
+DB096,Do your exercises every day.,Haz tus ejercicios todos los días.,ahs toos eh-hehr-SEE-syohs TOH-dohs lohs DEE-ahs,Training Room,Treatment,,General Latin American,,,,pending,,true
+DB097,We're going to call an interpreter.,Vamos a llamar a un intérprete.,BAH-mohs ah yah-MAHR ah oon een-TEHR-preh-teh,Training Room,Treatment,,General Latin American,,,,pending,,true
+DB098,Does it hurt?,¿Te duele?,teh DWEH-leh,Injury and Pain Communication,Pain check,,General Latin American,,,,pending,,true
+DB099,Where does it hurt?,¿Dónde te duele?,DOHN-deh teh DWEH-leh,Injury and Pain Communication,Pain check,body,General Latin American,,,,pending,,true
+DB100,Point to where it hurts.,Señala dónde te duele.,seh-NYAH-lah DOHN-deh teh DWEH-leh,Injury and Pain Communication,Pain check,body,General Latin American,,,,pending,,true
+DB101,When did the pain start?,¿Cuándo empezó el dolor?,KWAHN-doh ehm-peh-SOH ehl doh-LOHR,Injury and Pain Communication,Pain check,,General Latin American,,,,pending,,true
+DB102,"How much does it hurt, from zero to ten?","¿Cuánto te duele, de cero a diez?","KWAHN-toh teh DWEH-leh, deh SEH-roh ah dyehs",Injury and Pain Communication,Pain check,pain,General Latin American,,,,pending,,true
+DB103,Is the pain getting better?,¿Está mejorando el dolor?,ehs-TAH meh-hoh-RAHN-doh ehl doh-LOHR,Injury and Pain Communication,Pain check,,General Latin American,,,,pending,,true
+DB104,Is the pain getting worse?,¿Está empeorando el dolor?,ehs-TAH ehm-peh-oh-RAHN-doh ehl doh-LOHR,Injury and Pain Communication,Pain check,,General Latin American,,,,pending,,true
+DB105,Does it hurt when you move?,¿Te duele cuando te mueves?,teh DWEH-leh KWAHN-doh teh MWEH-behs,Injury and Pain Communication,Pain check,,General Latin American,,,,pending,,true
+DB106,Does it hurt when you run?,¿Te duele cuando corres?,teh DWEH-leh KWAHN-doh KOH-rrehs,Injury and Pain Communication,Pain check,,General Latin American,,,,pending,,true
+DB107,Have you had this injury before?,¿Has tenido esta lesión antes?,ahs teh-NEE-doh EHS-tah leh-SYOHN AHN-tehs,Injury and Pain Communication,Pain check,,General Latin American,,,,pending,,true
+DB108,Does your elbow hurt?,¿Te duele el codo?,teh DWEH-leh ehl KOH-doh,Injury and Pain Communication,Arm discomfort,,General Latin American,,,,pending,,true
+DB109,Does your shoulder hurt?,¿Te duele el hombro?,teh DWEH-leh ehl OHM-broh,Injury and Pain Communication,Arm discomfort,,General Latin American,,,,pending,,true
+DB110,Does it hurt when you throw?,¿Te duele al lanzar?,teh DWEH-leh ahl lahn-SAHR,Injury and Pain Communication,Arm discomfort,,General Latin American,,,,pending,,true
+DB111,Can you move your arm?,¿Puedes mover el brazo?,PWEH-dehs moh-BEHR ehl BRAH-soh,Injury and Pain Communication,Arm discomfort,,General Latin American,,,,pending,,true
+DB112,Did you feel something pop?,¿Sentiste un chasquido?,sehn-TEES-teh oon chahs-KEE-doh,Injury and Pain Communication,Arm discomfort,,General Latin American,,,,pending,,true
+DB113,Is your hand numb?,¿Tienes la mano entumecida?,TYEH-nehs lah MAH-noh ehn-too-meh-SEE-dah,Injury and Pain Communication,Arm discomfort,,General Latin American,,,,pending,,true
+DB114,Stop throwing.,Deja de lanzar.,DEH-hah deh lahn-SAHR,Injury and Pain Communication,Arm discomfort,,General Latin American,,,,pending,,true
+DB115,Does your knee hurt?,¿Te duele la rodilla?,teh DWEH-leh lah roh-DEE-yah,Injury and Pain Communication,Leg discomfort,,General Latin American,,,,pending,,true
+DB116,Can you put weight on your foot?,¿Puedes apoyar el pie?,PWEH-dehs ah-poh-YAHR ehl pyeh,Injury and Pain Communication,Leg discomfort,,General Latin American,,,,pending,,true
+DB117,Is it swollen?,¿Está hinchado?,ehs-TAH een-CHAH-doh,Injury and Pain Communication,Leg discomfort,,General Latin American,,,,pending,,true
+DB118,Do you need medical attention?,¿Necesitas atención médica?,neh-seh-SEE-tahs ah-tehn-SYOHN MEH-dee-kah,Injury and Pain Communication,Urgent care,,General Latin American,,,,pending,,true
+DB119,Did you hit your head?,¿Te golpeaste la cabeza?,teh gohl-peh-AHS-teh lah kah-BEH-sah,Injury and Pain Communication,Urgent care,,General Latin American,,,,pending,,true
+DB120,Do you feel dizzy?,¿Te sientes mareado?,teh SYEHN-tehs mah-reh-AH-doh,Injury and Pain Communication,Urgent care,,General Latin American,,,,pending,,true
+DB121,Are you having trouble breathing?,¿Tienes dificultad para respirar?,TYEH-nehs dee-fee-kool-TAHD PAH-rah rehs-pee-RAHR,Injury and Pain Communication,Urgent care,,General Latin American,,,,pending,,true
+DB122,Don't move. Help is coming.,No te muevas. Ya viene la ayuda.,"noh teh MWEH-bahs, yah BYEH-neh lah ah-YOO-dah",Injury and Pain Communication,Urgent care,,General Latin American,,,,pending,,true
+DB123,The bus leaves at eight.,El autobús sale a las ocho.,ehl ow-toh-BOOS SAH-leh ah lahs OH-choh,Travel and Scheduling,Team travel,,Dominican Republic; Puerto Rico; Cuba,guagua,"The everyday word for bus in all three places. Use ""autobús"" with mixed groups.",neutral,pending,,false
+DB124,We're riding the bus together.,Vamos juntos en el autobús.,BAH-mohs HOON-tohs ehn ehl ow-toh-BOOS,Travel and Scheduling,Team travel,,Mexico,camión,"In Mexico ""camión"" is an everyday word for bus. In most other countries it means truck.",neutral,pending,,false
+DB125,Don't be late.,No llegues tarde.,noh YEH-gehs TAHR-deh,Travel and Scheduling,Team travel,,General Latin American,,,,pending,,false
+DB126,Bring your passport.,Trae tu pasaporte.,TRAH-eh too pah-sah-POHR-teh,Travel and Scheduling,Team travel,,General Latin American,,,,pending,,false
+DB127,We're leaving soon.,Nos vamos pronto.,nohs BAH-mohs PROHN-toh,Travel and Scheduling,Team travel,,Mexico; Venezuela,ahorita,"""Ahorita"" often means right now or very soon here, but in the Dominican Republic and Puerto Rico it often means later. Give a clock time instead. Needs verification.",informal,pending,,false
+DB128,Your flight is tomorrow.,Tu vuelo es mañana.,too BWEH-loh ehs mah-NYAH-nah,Travel and Scheduling,Team travel,,General Latin American,,,,pending,,false
+DB129,Practice starts at nine.,La práctica empieza a las nueve.,lah PRAHK-tee-kah ehm-PYEH-sah ah lahs NWEH-beh,Travel and Scheduling,Daily schedule,,General Latin American,,,,pending,,false
+DB130,Be here at seven in the morning.,Llega aquí a las siete de la mañana.,YEH-gah ah-KEE ah lahs SYEH-teh deh lah mah-NYAH-nah,Travel and Scheduling,Daily schedule,,General Latin American,,,,pending,,false
+DB131,There's a meeting at two.,Hay una reunión a las dos.,ahy OO-nah reh-oo-NYOHN ah lahs dohs,Travel and Scheduling,Daily schedule,,General Latin American,,,,pending,,false
+DB132,Tomorrow is a day off.,Mañana es día libre.,mah-NYAH-nah ehs DEE-ah LEE-breh,Travel and Scheduling,Daily schedule,,General Latin American,,,,pending,,false
+DB133,The game was postponed.,El juego fue pospuesto.,ehl HWEH-goh fweh pohs-PWEHS-toh,Travel and Scheduling,Daily schedule,,General Latin American,,,,pending,,false
+DB134,The schedule changed.,Cambió el horario.,kahm-BYOH ehl oh-RAH-ryoh,Travel and Scheduling,Daily schedule,,General Latin American,,,,pending,,false
+DB135,This is your room.,Este es tu cuarto.,EHS-teh ehs too KWAHR-toh,Housing and Food,Housing,,General Latin American,,,,pending,,false
+DB136,Here is your key.,Aquí está tu llave.,ah-KEE ehs-TAH too YAH-beh,Housing and Food,Housing,,General Latin American,,,,pending,,false
+DB137,Do you need anything for your apartment?,¿Necesitas algo para tu apartamento?,neh-seh-SEE-tahs AHL-goh PAH-rah too ah-pahr-tah-MEHN-toh,Housing and Food,Housing,,General Latin American,,,,pending,,false
+DB138,Is something broken?,¿Hay algo roto?,ahy AHL-goh ROH-toh,Housing and Food,Housing,,General Latin American,,,,pending,,false
+DB139,Are you hungry?,¿Tienes hambre?,TYEH-nehs AHM-breh,Housing and Food,Meals,,General Latin American,,,,pending,,false
+DB140,Lunch is ready.,El almuerzo está listo.,ehl ahl-MWEHR-soh ehs-TAH LEES-toh,Housing and Food,Meals,,General Latin American,,,,pending,,false
+DB141,Do you have any food allergies?,¿Tienes alguna alergia a la comida?,TYEH-nehs ahl-GOO-nah ah-LEHR-hyah ah lah koh-MEE-dah,Housing and Food,Meals,,General Latin American,,,,pending,,true
+DB142,Would you like rice and beans?,¿Quieres arroz con frijoles?,KYEH-rehs ah-RROHS kohn free-HOH-lehs,Housing and Food,Meals,,Dominican Republic; Puerto Rico,habichuelas,The usual word for beans in both places. Needs verification.,neutral,pending,,false
+DB143,We have chicken and beans.,Hay pollo y frijoles.,ahy POH-yoh ee free-HOH-lehs,Housing and Food,Meals,,Venezuela,caraotas,"The usual word for beans in Venezuela, especially black beans. Needs verification.",neutral,pending,,false
+DB144,Would you like a banana?,¿Quieres un banano?,KYEH-rehs oon bah-NAH-noh,Housing and Food,Meals,,Dominican Republic,guineo,"The everyday word for a banana. ""Plátano"" usually means a cooking plantain there.",neutral,pending,,false
+DB145,Take a banana for the trip.,Llévate un banano para el viaje.,YEH-bah-teh oon bah-NAH-noh PAH-rah ehl BYAH-heh,Housing and Food,Meals,,Venezuela,cambur,"The everyday word for a banana, used only in Venezuela.",neutral,pending,,false
+DB146,This is your locker.,Este es tu casillero.,EHS-teh ehs too kah-see-YEH-roh,Clubhouse Operations,Equipment and laundry,,General Latin American,,,,pending,,false
+DB147,Put your dirty clothes here.,Pon la ropa sucia aquí.,pohn lah ROH-pah SOO-syah ah-KEE,Clubhouse Operations,Equipment and laundry,,General Latin American,,,,pending,,false
+DB148,What size do you wear?,¿Qué talla usas?,keh TAH-yah OO-sahs,Clubhouse Operations,Equipment and laundry,,General Latin American,,,,pending,,false
+DB149,Do you need a new bat?,¿Necesitas un bate nuevo?,neh-seh-SEE-tahs oon BAH-teh NWEH-boh,Clubhouse Operations,Equipment and laundry,,General Latin American,,,,pending,,false
+DB150,Throw it in the trash can.,Échalo en el bote de basura.,EH-chah-loh ehn ehl BOH-teh deh bah-SOO-rah,Clubhouse Operations,Equipment and laundry,,Dominican Republic; Puerto Rico,zafacón,The everyday word for a trash can in both places.,neutral,pending,,false
+DB151,"Sign here, please.","Firma aquí, por favor.","FEER-mah ah-KEE, pohr fah-BOHR",Clubhouse Operations,Team business,,General Latin American,,,,pending,,false
+DB152,The manager wants to talk to you.,El mánager quiere hablar contigo.,ehl MAH-nah-jehr KYEH-reh ah-BLAHR kohn-TEE-goh,Clubhouse Operations,Team business,,General Latin American,,,,pending,,false
+DB153,"Go to the office, please.","Ve a la oficina, por favor.","beh ah lah oh-fee-SEE-nah, pohr fah-BOHR",Clubhouse Operations,Team business,,General Latin American,,,,pending,,false
+DB154,"Phones away, please.","Guarden los teléfonos, por favor.","GWAHR-dehn lohs teh-LEH-foh-nohs, pohr fah-BOHR",Clubhouse Operations,Team business,,General Latin American,,,,pending,,false
+DB155,Good job!,¡Buen trabajo!,bwehn trah-BAH-hoh,Encouragement and Motivation,After a good play,,Puerto Rico,¡Wepa!,A cheer of excitement or approval. Fine in a friendly setting.,informal,pending,,false
+DB156,That was awesome!,¡Eso estuvo increíble!,EH-soh ehs-TOO-boh een-kreh-EE-bleh,Encouragement and Motivation,After a good play,,Puerto Rico,brutal,"Usually positive in Puerto Rico, meaning awesome. Its literal meaning is ""brutal"", so check before using it with players from elsewhere.",informal,pending,,false
+DB157,"Great, I like it.","Muy bien, me gusta.","mwee byehn, meh GOOS-tah",Encouragement and Motivation,After a good play,,Venezuela,chévere,Means cool or great. Also used in Puerto Rico.,informal,pending,,false
+DB158,"Nice work, that looks great.","Buen trabajo, se ve muy bien.","bwehn trah-BAH-hoh, seh beh mwee byehn",Encouragement and Motivation,After a good play,,Dominican Republic,nítido,"Means great or cool, mostly among younger speakers.",informal,pending,,false
+DB159,You can do it.,Tú puedes.,too PWEH-dehs,Encouragement and Motivation,Keep going,,General Latin American,,,,pending,,false
+DB160,Keep working hard.,Sigue trabajando duro.,SEE-geh trah-bah-HAHN-doh DOO-roh,Encouragement and Motivation,Keep going,,General Latin American,,,,pending,,false
+DB161,Give it your best.,Da lo mejor de ti.,dah loh meh-HOHR deh tee,Encouragement and Motivation,Keep going,,Mexico,Échale ganas.,Encourages someone to try hard. Needs verification.,informal,pending,,false
+DB162,"Go ahead, do it.","Adelante, hazlo.","ah-deh-LAHN-teh, AHS-loh",Encouragement and Motivation,Keep going,,Colombia,Hágale.,"A conversational ""go ahead"", documented in Medellín. Usage on the Caribbean coast needs verification.",informal,pending,,false
+DB163,Stay focused.,Mantente concentrado.,mahn-TEHN-teh kohn-sehn-TRAH-doh,Encouragement and Motivation,Keep going,,General Latin American,,,,pending,,false
+DB164,I believe in you.,Creo en ti.,KREH-oh ehn tee,Encouragement and Motivation,Keep going,,General Latin American,,,,pending,,false
+DB165,You're getting better every day.,Estás mejorando cada día.,ehs-TAHS meh-hoh-RAHN-doh KAH-dah DEE-ah,Encouragement and Motivation,Keep going,,General Latin American,,,,pending,,false
+DB166,Good morning.,Buenos días.,BWEH-nohs DEE-ahs,Everyday Conversation,Greetings,,General Latin American,,,,pending,,false
+DB167,How are you?,¿Cómo estás?,KOH-moh ehs-TAHS,Everyday Conversation,Greetings,,Dominican Republic,¿Qué lo que?,"A casual ""what's up?"" among friends. Too casual for a serious talk.",informal,pending,,false
+DB168,What's going on?,¿Qué pasa?,keh PAH-sah,Everyday Conversation,Greetings,,Cuba,¿Qué bolá?,A very common casual greeting among Cubans.,informal,pending,,false
+DB169,Nice to meet you.,Mucho gusto.,MOO-choh GOOS-toh,Everyday Conversation,Greetings,,General Latin American,,,,pending,,false
+DB170,What's your name?,¿Cómo te llamas?,KOH-moh teh YAH-mahs,Everyday Conversation,Greetings,,General Latin American,,,,pending,,false
+DB171,See you tomorrow.,Hasta mañana.,AHS-tah mah-NYAH-nah,Everyday Conversation,Greetings,,General Latin American,,,,pending,,false
+DB172,Where are you from?,¿De dónde eres?,deh DOHN-deh EH-rehs,Everyday Conversation,Getting to know a player,,General Latin American,,,,pending,,false
+DB173,How is your family?,¿Cómo está tu familia?,KOH-moh ehs-TAH too fah-MEE-lyah,Everyday Conversation,Getting to know a player,,General Latin American,,,,pending,,false
+DB174,He's a good friend.,Es un buen amigo.,ehs oon bwehn ah-MEE-goh,Everyday Conversation,Getting to know a player,,Venezuela,pana,Means friend or buddy. Also used in the Dominican Republic.,informal,pending,,false
+DB175,"Hey, man.","Hola, amigo.","OH-lah, ah-MEE-goh",Everyday Conversation,Getting to know a player,,Venezuela,chamo,"Similar to ""dude"". Coming from staff it can sound forced, so it is mainly useful to recognize.",informal,pending,,false
+DB176,"Hey, buddy.","Hola, compañero.","OH-lah, kohm-pah-NYEH-roh",Everyday Conversation,Getting to know a player,,Cuba,asere,Used between friends. Not suitable for formal settings.,informal,pending,,false
+DB177,"What's up, friend?","¿Qué tal, amigo?","keh tahl, ah-MEE-goh",Everyday Conversation,Getting to know a player,,Colombia,parce,"Used between friends, especially around Medellín. Less typical of the Caribbean coast. Needs verification.",informal,pending,,false
+DB178,He's street-smart.,Es muy astuto.,ehs mwee ahs-TOO-toh,Everyday Conversation,Getting to know a player,,Dominican Republic,tíguere,"Can be admiring, but can also call someone a hustler. Learn to recognize it; do not use it to describe a player.",potentially offensive,pending,,false
+DB179,Can you repeat that?,¿Puedes repetir eso?,PWEH-dehs reh-peh-TEER EH-soh,Everyday Conversation,Clear communication,,General Latin American,,,,pending,,false
+DB180,I'm learning Spanish.,Estoy aprendiendo español.,ehs-TOY ah-prehn-DYEHN-doh ehs-pah-NYOHL,Everyday Conversation,Clear communication,,General Latin American,,,,pending,,false
+DB181,Do you have any questions?,¿Tienes alguna pregunta?,TYEH-nehs ahl-GOO-nah preh-GOON-tah,Everyday Conversation,Clear communication,,General Latin American,,,,pending,,false
+DB182,Do you want an interpreter?,¿Quieres un intérprete?,KYEH-rehs oon een-TEHR-preh-teh,Everyday Conversation,Clear communication,,General Latin American,,,,pending,,false
+DB183,Thank you.,Gracias.,GRAH-syahs,Everyday Conversation,Clear communication,,General Latin American,,,,pending,,false

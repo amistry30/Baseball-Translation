@@ -1,9 +1,10 @@
 # Phrase library
 
-`phrases.csv` holds every phrase. The phrases, pronunciation guides, and slang
-notes were drafted with AI help from published sources. **No native speaker,
-interpreter, or medical professional has reviewed them yet**, so every phrase is
-marked `pending`.
+`phrases.csv` holds every staff phrase, `responses.csv` the player answers, and
+`body_parts.csv` the body-part buttons. The translations, pronunciation guides, and
+slang notes were drafted with AI help from published sources. **No native speaker,
+interpreter, or medical professional has reviewed them yet**, so every
+translation is marked `pending`.
 
 ## Add or edit a phrase
 
@@ -21,6 +22,7 @@ marked `pending`.
 | `english`, `spanish` | The phrase. The Spanish is neutral Latin American |
 | `pronunciation` | The guide for English speakers, described below |
 | `category`, `situation` | Where the phrase belongs. The category must be in the list in `modules/validation.py` |
+| `answer_with` | How the player answers: blank for words, `pain` for the pain scale, `body` for body parts |
 | `region` | `General Latin American`, or the places where the slang is used, separated by `; ` |
 | `slang` | An optional regional or colloquial term, or a full alternative phrase |
 | `slang_explanation` | What the slang means and when to use it |
@@ -32,6 +34,17 @@ marked `pending`.
 `slang_register` and `reviewed_by` are additions to the original plan. The first
 records whether a term suits a professional setting. The second means a phrase
 can't be marked verified without naming who checked it.
+
+## Player answers
+
+In `responses.csv`, `group` decides where an answer appears:
+
+- `basic`: always shown first, such as "Sí"
+- `common`: always shown under "Más respuestas"
+- `situation`: shown only when the staff phrase has the same `situation`
+
+A mistake in `responses.csv` or `body_parts.csv` stops Player Mode with a message
+that names the row, because a missing answer could otherwise go unnoticed.
 
 ## Related searches
 
