@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dugout Bridge">
+  <rect x="11" y="11" width="42" height="42" rx="8" fill="#FFFFFF" transform="rotate(45 32 32)"/>
+  <g fill="none" stroke="#1D5AD6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M12 38H52"/>
+    <path d="M23 20V46M41 20V46"/>
+    <path d="M12.5 33Q20 30 23 20Q32 40 41 20Q44 30 51.5 33" stroke-width="3"/>
+  </g>
+</svg>

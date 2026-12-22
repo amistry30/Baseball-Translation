@@ -1,0 +1,21 @@
+# Streamlit reads this file at startup. Restart the app after changing it.
+
+[server]
+enableStaticServing = true  # serves the font in static/
+
+[client]
+toolbarMode = "viewer"  # hides developer buttons such as Deploy
+
+[theme]
+base = "light"
+primaryColor = "#3978F6"
+backgroundColor = "#F4F6FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#101B2D"
+font = "Archivo, sans-serif"
+baseRadius = "0.75rem"
+
+[[theme.fontFaces]]
+family = "Archivo"
+url = "app/static/archivo.woff2"
+weight = "100 900"

@@ -1,0 +1,196 @@
+/* Dugout Bridge styles.
+   Streamlit's theme (.streamlit/config.toml) sets the base colors and font.
+   This file adds what the theme can't do. A container made with
+   st.container(key="name") gets the CSS class .st-key-name. */
+
+:root {
+  --navy: #101b2d;
+  --blue: #3978f6;
+  --white: #ffffff;
+  --gray: #f4f6fa;
+  --slate: #718096;
+  --green: #22a06b;
+  --amber: #e8a23a;
+
+  /* Darker versions of blue and slate, so small text stays readable. */
+  --blue-dark: #1d5ad6;
+  --slate-dark: #566378;
+  --line: #d9dfe9;
+}
+
+/* Page frame */
+[data-testid="stHeader"] { display: none; }
+[data-testid="stMainBlockContainer"] {
+  max-width: 60rem;
+  padding: 0 1.25rem 3rem;
+}
+:focus-visible {
+  outline: 3px solid var(--blue) !important;
+  outline-offset: 3px;
+}
+
+/* Header: navy for staff, blue for players. The wide shadow, clipped top and
+   bottom, extends the color to both edges of the screen. */
+.st-key-header-home, .st-key-header-staff, .st-key-header-player {
+  --bar: var(--navy);
+  background: var(--bar);
+  box-shadow: 0 0 0 100vmax var(--bar);
+  clip-path: inset(0 -100vmax);
+  padding: 0.75rem 0;
+}
+.st-key-header-player { --bar: var(--blue-dark); }
+
+.brand { display: flex; align-items: center; gap: 0.625rem; color: var(--white); }
+.brand img { width: 2.5rem; height: 2.5rem; flex: none; }
+.brand-name {
+  font-size: 1.125rem;
+  font-weight: 750;
+  font-variation-settings: "wdth" 112;
+  line-height: 1.1;
+}
+.brand-mode { font-size: 0.9375rem; line-height: 1.3; }
+
+[class*="st-key-header-"] [data-testid="stPageLink"] a {
+  min-height: 3rem;
+  padding: 0 1rem;
+  border: 1.5px solid rgb(255 255 255 / 0.55);
+  border-radius: 999px;
+  background: transparent;
+}
+[class*="st-key-header-"] [data-testid="stPageLink"] a:hover { background: rgb(255 255 255 / 0.14); }
+[class*="st-key-header-"] [data-testid="stPageLink"] a * { color: var(--white); font-weight: 600; }
+[class*="st-key-header-"] :focus-visible { outline-color: var(--white) !important; }
+
+/* Home: two sides joined by the logo */
+.st-key-home-sides { position: relative; gap: 0; margin-top: 1.5rem; }
+.st-key-home-sides [data-testid="stHorizontalBlock"] { gap: 0; }
+.st-key-side-staff, .st-key-side-player {
+  position: relative;
+  min-height: 27rem;
+  padding: 2rem;
+  justify-content: flex-end;
+}
+.st-key-side-staff { background: var(--navy); border-radius: 1.75rem 0 0 1.75rem; }
+.st-key-side-player { background: var(--blue-dark); border-radius: 0 1.75rem 1.75rem 0; }
+.side-title {
+  margin: 0;
+  color: var(--white);
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 750;
+  font-variation-settings: "wdth" 108;
+  line-height: 1.05;
+}
+.side-text { margin: 0.625rem 0 0; color: var(--white); font-size: 1.125rem; line-height: 1.45; }
+[class*="st-key-side-"] [data-testid="stPageLink"] a {
+  min-height: 3.5rem;
+  padding: 0 1.5rem;
+  border-radius: 999px;
+  background: var(--white);
+}
+[class*="st-key-side-"] [data-testid="stPageLink"] a * { color: var(--navy); font-size: 1.0625rem; font-weight: 700; }
+/* The link's tap area covers its whole side. */
+[class*="st-key-side-"] [data-testid="stElementContainer"],
+[class*="st-key-side-"] [data-testid="stPageLink"],
+[class*="st-key-side-"] [data-testid="stPageLink"] * { position: static; }
+[class*="st-key-side-"] [data-testid="stPageLink"] a::after { content: ""; position: absolute; inset: 0; }
+[class*="st-key-side-"]:hover [data-testid="stPageLink"] a { background: var(--gray); }
+[class*="st-key-side-"] :focus-visible { outline-color: var(--white) !important; }
+
+/* Position the logo against both sides, not against its own wrapper. */
+.st-key-home-sides [data-testid="stElementContainer"]:has(.seam-logo),
+.st-key-home-sides [data-testid="stHtml"]:has(.seam-logo) { position: static; }
+.seam-logo {
+  position: absolute;
+  z-index: 1;
+  left: 50%;
+  top: 7.5rem;
+  width: 9rem;
+  height: 9rem;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.seam-logo img { display: block; width: 100%; height: 100%; }
+
+/* Phrase card */
+.phrase-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 1.75rem;
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+.phrase-spanish {
+  margin: 0;
+  font-size: clamp(3rem, 12vw, 6.5rem);
+  font-weight: 750;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  overflow-wrap: break-word;
+  text-wrap: balance;
+}
+.phrase-english { margin: 1.5rem 0 0; font-size: 1.375rem; font-weight: 600; }
+.phrase-say { margin: 0.25rem 0 1.5rem; font-size: 1.125rem; color: var(--slate-dark); }
+
+/* Status badge: color and words, never color alone */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.375rem 0.875rem;
+  border-radius: 999px;
+  color: var(--navy);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.badge::before { content: ""; width: 0.625rem; height: 0.625rem; border-radius: 50%; background: var(--dot); }
+.badge-verified { --dot: var(--green); background: #e2f4ec; }
+.badge-ai { --dot: var(--amber); background: #fcf0dc; }
+.badge-pending { --dot: var(--slate); background: #e8ecf2; }
+
+/* Player answers */
+.st-key-answers { gap: 0.75rem; }
+.st-key-answers button {
+  min-height: 5.25rem;
+  border: 2px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--white);
+  color: var(--navy);
+  transition: background 120ms, border-color 120ms;
+}
+.st-key-answers button p { font-size: 1.625rem; font-weight: 700; }
+.st-key-answers button:hover { border-color: var(--blue); color: var(--navy); }
+.st-key-answers button[kind="primary"] {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+  color: var(--white);
+}
+
+.confirmation {
+  padding: 1.25rem 1.5rem;
+  border-radius: 1.25rem;
+  background: #e2f4ec;
+  border: 2px solid var(--green);
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+.page-title { margin: 1.25rem 0 0; font-size: clamp(1.75rem, 6vw, 2.5rem); font-weight: 750; line-height: 1.1; }
+.page-text { margin: 0; font-size: 1.0625rem; color: var(--slate-dark); }
+.safety-notice { margin: 1rem 0 0; font-size: 0.9375rem; line-height: 1.5; color: var(--slate-dark); }
+
+/* Phones: the two sides stack, and the logo sits on the join */
+@media (max-width: 640px) {
+  .st-key-side-staff, .st-key-side-player { min-height: 17rem; padding: 1.5rem; }
+  .st-key-side-staff { justify-content: flex-start; border-radius: 1.5rem 1.5rem 0 0; }
+  .st-key-side-player { border-radius: 0 0 1.5rem 1.5rem; }
+  .seam-logo { left: auto; right: 1rem; top: 50%; width: 5.5rem; height: 5.5rem; transform: translateY(-50%); }
+  .brand { gap: 0.5rem; }
+  .brand img { width: 2.125rem; height: 2.125rem; }
+  .brand-name { font-size: 0.9375rem; }
+  .brand-mode { font-size: 0.875rem; }
+  [class*="st-key-header-"] { gap: 0.5rem; }
+  [class*="st-key-header-"] [data-testid="stHorizontalBlock"] { gap: 0.375rem; }
+  [class*="st-key-header-"] [data-testid="stPageLink"] a { padding: 0 0.75rem; }
+  [class*="st-key-header-"] [data-testid="stPageLink"] a * { font-size: 0.875rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; }
+}
